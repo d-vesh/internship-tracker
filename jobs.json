@@ -21,17 +21,6 @@
     "posted": "2026-11-15",
     "title": "Software Engineer, AI Platform - Intern"
   },
-  "4393994090": {
-    "apply_url": "https://www.linkedin.com/jobs/view/cyber-security-solution-engineer-intern-at-paramify-4393994090",
-    "category": "Software Engineering",
-    "company": "Paramify",
-    "first_seen": "2026-10-29",
-    "id": "4393994090",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/cyber-security-solution-engineer-intern-at-paramify-4393994090",
-    "location": "Lehi, UT",
-    "posted": "2026-10-29",
-    "title": "Cyber Security Solution Engineer (Intern)"
-  },
   "4400635785": {
     "apply_url": "https://www.linkedin.com/jobs/view/devops-engineer-skillbridge-intern-28114-at-enlighten-4400635785",
     "category": "Software Engineering",
@@ -43,16 +32,27 @@
     "posted": "2026-11-14",
     "title": "DevOps Engineer (Skillbridge Intern) - 28114"
   },
-  "4414777718": {
-    "apply_url": "https://www.linkedin.com/jobs/view/year-at-palantir-forward-deployed-software-engineer-internship-usg-at-palantir-technologies-4414777718",
+  "4416595142": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-robotics-at-neuralink-4416595142",
     "category": "Software Engineering",
-    "company": "Palantir Technologies",
-    "first_seen": "2026-10-29",
-    "id": "4414777718",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/year-at-palantir-forward-deployed-software-engineer-internship-usg-at-palantir-technologies-4414777718",
-    "location": "Washington, DC",
-    "posted": "2026-10-29",
-    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG"
+    "company": "Neuralink",
+    "first_seen": "2026-11-29",
+    "id": "4416595142",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-robotics-at-neuralink-4416595142",
+    "location": "South San Francisco, CA",
+    "posted": "2026-11-29",
+    "title": "Software Engineer Intern, Robotics"
+  },
+  "4416709802": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-infrastructure-at-neuralink-4416709802",
+    "category": "Software Engineering",
+    "company": "Neuralink",
+    "first_seen": "2026-11-29",
+    "id": "4416709802",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-infrastructure-at-neuralink-4416709802",
+    "location": "South San Francisco, CA",
+    "posted": "2026-11-29",
+    "title": "Software Engineer Intern, Infrastructure"
   },
   "4416984825": {
     "apply_url": "https://www.linkedin.com/jobs/view/chip-simulation-software-intern-at-etched-4416984825",
@@ -164,17 +164,6 @@
     "posted": "2026-11-22",
     "title": "Software Engineer, Internship"
   },
-  "4440203691": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-skillbridge-intern-23875-at-mission-technologies-a-division-of-hii-4440203691",
-    "category": "Software Engineering",
-    "company": "Mission Technologies, a division of HII",
-    "first_seen": "2026-10-29",
-    "id": "4440203691",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-skillbridge-intern-23875-at-mission-technologies-a-division-of-hii-4440203691",
-    "location": "Greater Roanoke Area",
-    "posted": "2026-10-29",
-    "title": "Software Engineer (SkillBridge Intern) - 23875"
-  },
   "4440469024": {
     "apply_url": "https://www.linkedin.com/jobs/view/fpga-engineer-intern-summer-2027-chicago-at-optiver-4440469024",
     "category": "Software Engineering",
@@ -274,17 +263,6 @@
     "posted": "2026-11-11",
     "title": "Software Engineer Intern (TikTok-Agentic Creation-AIGC) - 2027 Summer"
   },
-  "4448252180": {
-    "apply_url": "https://www.linkedin.com/jobs/view/2027-business-technology-solutions-intern-data-software-engineering-undergraduate-at-abbvie-4448252180",
-    "category": "Software Engineering",
-    "company": "AbbVie",
-    "first_seen": "2026-10-29",
-    "id": "4448252180",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/2027-business-technology-solutions-intern-data-software-engineering-undergraduate-at-abbvie-4448252180",
-    "location": "North Chicago, IL",
-    "posted": "2026-10-29",
-    "title": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)"
-  },
   "4448305930": {
     "apply_url": "https://www.linkedin.com/jobs/view/2027-summer-intern-engineering-embedded-systems-at-hubbell-incorporated-4448305930",
     "category": "Software Engineering",
@@ -372,6 +350,17 @@
     "location": "Washington, DC",
     "posted": "2026-11-01",
     "title": "Summer 2027 AI/ML Engineering Intern"
+  },
+  "4450857207": {
+    "apply_url": "https://www.linkedin.com/jobs/view/intern-application-developer-%E2%80%93-adobe-2027-at-ibm-4450857207",
+    "category": "Software Engineering",
+    "company": "IBM",
+    "first_seen": "2026-11-29",
+    "id": "4450857207",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-application-developer-%E2%80%93-adobe-2027-at-ibm-4450857207",
+    "location": "Buffalo, NY",
+    "posted": "2026-11-29",
+    "title": "Intern Application Developer \u2013 Adobe - 2027"
   },
   "4451009963": {
     "apply_url": "https://www.linkedin.com/jobs/view/technical-sales-engineer-intern-entry-level-sales-program-2027-at-ibm-4451009963",
@@ -494,6 +483,17 @@
     "posted": "2026-11-12",
     "title": "Software Engineer Intern, Implant"
   },
+  "4454590867": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-at-notion-4454590867",
+    "category": "Software Engineering",
+    "company": "Notion",
+    "first_seen": "2026-11-29",
+    "id": "4454590867",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-at-notion-4454590867",
+    "location": "New York, NY",
+    "posted": "2026-11-29",
+    "title": "Software Engineer Intern (Summer 2027)"
+  },
   "4454977461": {
     "apply_url": "https://www.linkedin.com/jobs/view/solutions-engineer-intern-advertisement-team-2027-summer-at-tiktok-4454977461",
     "category": "Software Engineering",
@@ -515,17 +515,6 @@
     "location": "San Jose, CA",
     "posted": "2026-11-15",
     "title": "Site Reliability Engineer Intern (Global SRE) - 2027 Summer"
-  },
-  "4456517655": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-internship-summer-2027-at-springs-window-fashions-4456517655",
-    "category": "Software Engineering",
-    "company": "Springs Window Fashions",
-    "first_seen": "2026-10-29",
-    "id": "4456517655",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-internship-summer-2027-at-springs-window-fashions-4456517655",
-    "location": "New York, NY",
-    "posted": "2026-10-29",
-    "title": "Software Engineering Internship - Summer 2027"
   },
   "4456521199": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-developer-intern-tucson-az-at-ibm-4456521199",
@@ -559,17 +548,6 @@
     "location": "Syracuse, NY",
     "posted": "2026-11-16",
     "title": "Engineering Intern (Spring 2027)"
-  },
-  "4457692099": {
-    "apply_url": "https://www.linkedin.com/jobs/view/ai-infra-engineer-intern-recommendation-llm-2027-summer-at-tiktok-4457692099",
-    "category": "Software Engineering",
-    "company": "TikTok",
-    "first_seen": "2026-10-29",
-    "id": "4457692099",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/ai-infra-engineer-intern-recommendation-llm-2027-summer-at-tiktok-4457692099",
-    "location": "San Jose, CA",
-    "posted": "2026-10-29",
-    "title": "AI Infra Engineer Intern (Recommendation & LLM) - 2027 Summer"
   },
   "4457711570": {
     "apply_url": "https://www.linkedin.com/jobs/view/machine-learning-ai-infrastructure-engineering-intern-ai-platform-phd-winter-2027-at-netflix-4457711570",
@@ -735,39 +713,6 @@
     "location": "New York, NY",
     "posted": "2026-10-30",
     "title": "Software Engineer Intern - (Summer 2027)"
-  },
-  "4459073264": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-computer-science-summer-2027-intern-at-honeywell-technologies-4459073264",
-    "category": "Software Engineering",
-    "company": "Honeywell Technologies",
-    "first_seen": "2026-10-29",
-    "id": "4459073264",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-computer-science-summer-2027-intern-at-honeywell-technologies-4459073264",
-    "location": "United States",
-    "posted": "2026-10-29",
-    "title": "Software Engineer & Computer Science - Summer 2027 Intern"
-  },
-  "4459083109": {
-    "apply_url": "https://www.linkedin.com/jobs/view/mobile-software-engineering-intern-2027-at-verkada-4459083109",
-    "category": "Software Engineering",
-    "company": "Verkada",
-    "first_seen": "2026-10-29",
-    "id": "4459083109",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/mobile-software-engineering-intern-2027-at-verkada-4459083109",
-    "location": "San Mateo, CA",
-    "posted": "2026-10-29",
-    "title": "Mobile Software Engineering Intern 2027"
-  },
-  "4459085098": {
-    "apply_url": "https://www.linkedin.com/jobs/view/embedded-software-engineering-intern-2027-at-verkada-4459085098",
-    "category": "Software Engineering",
-    "company": "Verkada",
-    "first_seen": "2026-10-29",
-    "id": "4459085098",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/embedded-software-engineering-intern-2027-at-verkada-4459085098",
-    "location": "San Mateo, CA",
-    "posted": "2026-10-29",
-    "title": "Embedded Software Engineering Intern 2027"
   },
   "4459248928": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-at-c3-ai-4459248928",
@@ -1308,6 +1253,17 @@
     "posted": "2026-11-08",
     "title": "Technology Internship Program (AI Engineering)"
   },
+  "4461452052": {
+    "apply_url": "https://www.linkedin.com/jobs/view/firmware-engineer-intern-bs-summer-2027-at-marvell-technology-4461452052",
+    "category": "Software Engineering",
+    "company": "Marvell Technology",
+    "first_seen": "2026-11-29",
+    "id": "4461452052",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/firmware-engineer-intern-bs-summer-2027-at-marvell-technology-4461452052",
+    "location": "Santa Clara, CA",
+    "posted": "2026-11-29",
+    "title": "Firmware Engineer Intern, BS - Summer 2027"
+  },
   "4461455006": {
     "apply_url": "https://www.linkedin.com/jobs/view/firmware-engineer-intern-bs-summer-2027-at-marvell-technology-4461455006",
     "category": "Software Engineering",
@@ -1440,6 +1396,17 @@
     "posted": "2026-11-26",
     "title": "Platform Engineering Intern"
   },
+  "4462368531": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-bci-applications-at-neuralink-4462368531",
+    "category": "Software Engineering",
+    "company": "Neuralink",
+    "first_seen": "2026-11-29",
+    "id": "4462368531",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-bci-applications-at-neuralink-4462368531",
+    "location": "San Francisco, CA",
+    "posted": "2026-11-29",
+    "title": "Software Engineer Intern, BCI Applications"
+  },
   "4462426948": {
     "apply_url": "https://www.linkedin.com/jobs/view/web-developer-intern-at-motion-4462426948",
     "category": "Software Engineering",
@@ -1539,6 +1506,28 @@
     "posted": "2026-11-28",
     "title": "2027 Summer Software, Data & AI Engineering Interns"
   },
+  "4463122871": {
+    "apply_url": "https://www.linkedin.com/jobs/view/2027-electrical-computer-engineering-intern-at-alcon-4463122871",
+    "category": "Software Engineering",
+    "company": "Alcon",
+    "first_seen": "2026-11-29",
+    "id": "4463122871",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/2027-electrical-computer-engineering-intern-at-alcon-4463122871",
+    "location": "Lake Forest, CA",
+    "posted": "2026-11-29",
+    "title": "2027 Electrical & Computer Engineering Intern"
+  },
+  "4463125778": {
+    "apply_url": "https://www.linkedin.com/jobs/view/consulting-engineer-i-intern-united-states-at-cisco-4463125778",
+    "category": "Software Engineering",
+    "company": "Cisco",
+    "first_seen": "2026-11-29",
+    "id": "4463125778",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/consulting-engineer-i-intern-united-states-at-cisco-4463125778",
+    "location": "Durham, NC",
+    "posted": "2026-11-29",
+    "title": "Consulting Engineer I (Intern) - United States"
+  },
   "4463125779": {
     "apply_url": "https://www.linkedin.com/jobs/view/consulting-engineer-i-intern-united-states-at-cisco-4463125779",
     "category": "Software Engineering",
@@ -1616,6 +1605,50 @@
     "posted": "2026-11-08",
     "title": "Software Development Engineer Intern/Co-Op, ROBOTICS - 2027"
   },
+  "4463334747": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463334747",
+    "category": "Software Engineering",
+    "company": "Amazon",
+    "first_seen": "2026-11-29",
+    "id": "4463334747",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463334747",
+    "location": "Nashville, TN",
+    "posted": "2026-11-29",
+    "title": "Software Development Engineer Intern/Co-Op, ROBOTICS - 2027"
+  },
+  "4463338673": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463338673",
+    "category": "Software Engineering",
+    "company": "Amazon",
+    "first_seen": "2026-11-29",
+    "id": "4463338673",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463338673",
+    "location": "Bellevue, WA",
+    "posted": "2026-11-29",
+    "title": "Software Development Engineer Intern/Co-Op, ROBOTICS - 2027"
+  },
+  "4463343570": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463343570",
+    "category": "Software Engineering",
+    "company": "Amazon",
+    "first_seen": "2026-11-29",
+    "id": "4463343570",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463343570",
+    "location": "Seattle, WA",
+    "posted": "2026-11-29",
+    "title": "Software Development Engineer Intern/Co-Op, ROBOTICS - 2027"
+  },
+  "4463350432": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463350432",
+    "category": "Software Engineering",
+    "company": "Amazon",
+    "first_seen": "2026-11-29",
+    "id": "4463350432",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463350432",
+    "location": "Middlesex County, MA",
+    "posted": "2026-11-29",
+    "title": "Software Development Engineer Intern/Co-Op, ROBOTICS - 2027"
+  },
   "4463351089": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-co-op-robotics-2027-at-amazon-4463351089",
     "category": "Software Engineering",
@@ -1626,6 +1659,17 @@
     "location": "Austin, TX",
     "posted": "2026-11-08",
     "title": "Software Development Engineer Intern/Co-Op, ROBOTICS - 2027"
+  },
+  "4463351620": {
+    "apply_url": "https://www.linkedin.com/jobs/view/autonomy-engineer-intern-computer-vision-deep-learning-2027-at-skydio-4463351620",
+    "category": "Software Engineering",
+    "company": "Skydio",
+    "first_seen": "2026-11-29",
+    "id": "4463351620",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/autonomy-engineer-intern-computer-vision-deep-learning-2027-at-skydio-4463351620",
+    "location": "San Mateo, CA",
+    "posted": "2026-11-29",
+    "title": "Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027"
   },
   "4463491824": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-internship-summer-2027-at-perpay-inc-4463491824",
@@ -1693,6 +1737,17 @@
     "posted": "2026-11-09",
     "title": "Engineering Co-op - Summer 2027"
   },
+  "4463602901": {
+    "apply_url": "https://www.linkedin.com/jobs/view/engineering-co-op-spring-2027-at-rovisys-4463602901",
+    "category": "Software Engineering",
+    "company": "RoviSys",
+    "first_seen": "2026-11-29",
+    "id": "4463602901",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/engineering-co-op-spring-2027-at-rovisys-4463602901",
+    "location": "Peachtree City, GA",
+    "posted": "2026-11-29",
+    "title": "Engineering Co-op - Spring 2027"
+  },
   "4463603874": {
     "apply_url": "https://www.linkedin.com/jobs/view/engineering-co-op-spring-2027-at-rovisys-4463603874",
     "category": "Software Engineering",
@@ -1737,6 +1792,39 @@
     "posted": "2026-11-09",
     "title": "Engineering Co-op - Summer 2027"
   },
+  "4463611737": {
+    "apply_url": "https://www.linkedin.com/jobs/view/engineering-co-op-summer-2027-at-rovisys-4463611737",
+    "category": "Software Engineering",
+    "company": "RoviSys",
+    "first_seen": "2026-11-29",
+    "id": "4463611737",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/engineering-co-op-summer-2027-at-rovisys-4463611737",
+    "location": "Holly Springs, NC",
+    "posted": "2026-11-29",
+    "title": "Engineering Co-op - Summer 2027"
+  },
+  "4463613658": {
+    "apply_url": "https://www.linkedin.com/jobs/view/engineering-co-op-summer-2027-at-rovisys-4463613658",
+    "category": "Software Engineering",
+    "company": "RoviSys",
+    "first_seen": "2026-11-29",
+    "id": "4463613658",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/engineering-co-op-summer-2027-at-rovisys-4463613658",
+    "location": "Aurora, OH",
+    "posted": "2026-11-29",
+    "title": "Engineering Co-op - Summer 2027"
+  },
+  "4463615614": {
+    "apply_url": "https://www.linkedin.com/jobs/view/data-engineer-intern-at-cnh-4463615614",
+    "category": "Software Engineering",
+    "company": "CNH",
+    "first_seen": "2026-11-29",
+    "id": "4463615614",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/data-engineer-intern-at-cnh-4463615614",
+    "location": "Tempe, AZ",
+    "posted": "2026-11-29",
+    "title": "Data Engineer Intern"
+  },
   "4463615637": {
     "apply_url": "https://www.linkedin.com/jobs/view/engineering-co-op-summer-2027-at-rovisys-4463615637",
     "category": "Software Engineering",
@@ -1780,6 +1868,17 @@
     "location": "Thousand Oaks, CA",
     "posted": "2026-11-08",
     "title": "Engineering Co-op - Summer 2027"
+  },
+  "4463678579": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-cnh-4463678579",
+    "category": "Software Engineering",
+    "company": "CNH",
+    "first_seen": "2026-11-29",
+    "id": "4463678579",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-cnh-4463678579",
+    "location": "Tempe, AZ",
+    "posted": "2026-11-29",
+    "title": "Software Engineer Intern"
   },
   "4464134225": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-campus-recruiting-2027-at-domino-data-lab-4464134225",
@@ -2001,28 +2100,6 @@
     "posted": "2026-11-02",
     "title": "Quantitative Research Engineer \u2013 PhD Intern (US)"
   },
-  "4465922823": {
-    "apply_url": "https://www.linkedin.com/jobs/view/2027-summer-internship-software-engineer-at-q2-4465922823",
-    "category": "Software Engineering",
-    "company": "Q2",
-    "first_seen": "2026-10-29",
-    "id": "4465922823",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/2027-summer-internship-software-engineer-at-q2-4465922823",
-    "location": "Austin, TX",
-    "posted": "2026-10-29",
-    "title": "2027 Summer Internship - Software Engineer"
-  },
-  "4465922830": {
-    "apply_url": "https://www.linkedin.com/jobs/view/2027-summer-internship-machine-learning-engineer-at-q2-4465922830",
-    "category": "Software Engineering",
-    "company": "Q2",
-    "first_seen": "2026-10-29",
-    "id": "4465922830",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/2027-summer-internship-machine-learning-engineer-at-q2-4465922830",
-    "location": "Austin, TX",
-    "posted": "2026-10-29",
-    "title": "2027 Summer Internship - Machine Learning Engineer"
-  },
   "4465961864": {
     "apply_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-intern-payment-2027-summer-at-tiktok-usds-joint-venture-4465961864",
     "category": "Software Engineering",
@@ -2034,17 +2111,6 @@
     "posted": "2026-11-19",
     "title": "Machine Learning Engineer Intern (Payment) - 2027 Summer"
   },
-  "4465971169": {
-    "apply_url": "https://www.linkedin.com/jobs/view/algorithm-development-engineer-intern-at-analog-devices-4465971169",
-    "category": "Software Engineering",
-    "company": "Analog Devices",
-    "first_seen": "2026-10-29",
-    "id": "4465971169",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/algorithm-development-engineer-intern-at-analog-devices-4465971169",
-    "location": "Wilmington, MA",
-    "posted": "2026-10-29",
-    "title": "Algorithm Development Engineer Intern"
-  },
   "4466234350": {
     "apply_url": "https://www.linkedin.com/jobs/view/project-engineering-intern-digital-grid-management-summer-2027-at-aspen-technology-4466234350",
     "category": "Software Engineering",
@@ -2055,17 +2121,6 @@
     "location": "Greater Minneapolis-St. Paul Area",
     "posted": "2026-10-30",
     "title": "Project Engineering Intern - Digital Grid Management - Summer 2027"
-  },
-  "4466236314": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-development-intern-digital-grid-management-summer-2027-at-aspen-technology-4466236314",
-    "category": "Software Engineering",
-    "company": "Aspen Technology",
-    "first_seen": "2026-10-29",
-    "id": "4466236314",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-intern-digital-grid-management-summer-2027-at-aspen-technology-4466236314",
-    "location": "Greater Minneapolis-St. Paul Area",
-    "posted": "2026-10-29",
-    "title": "Software Development Intern - Digital Grid Management - Summer 2027"
   },
   "4466340793": {
     "apply_url": "https://www.linkedin.com/jobs/view/systems-engineer-intern-at-cnh-4466340793",
@@ -2144,50 +2199,6 @@
     "posted": "2026-11-19",
     "title": "Embedded Software Engineer Intern"
   },
-  "4466552755": {
-    "apply_url": "https://www.linkedin.com/jobs/view/ground-software-engineering-intern-at-york-space-systems-4466552755",
-    "category": "Software Engineering",
-    "company": "York Space Systems",
-    "first_seen": "2026-10-29",
-    "id": "4466552755",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/ground-software-engineering-intern-at-york-space-systems-4466552755",
-    "location": "Greenwood Village, CO",
-    "posted": "2026-10-29",
-    "title": "Ground Software Engineering Intern"
-  },
-  "4466555098": {
-    "apply_url": "https://www.linkedin.com/jobs/view/solaria-labs-software-development-co-op-jan-june-2027-at-liberty-mutual-insurance-4466555098",
-    "category": "Software Engineering",
-    "company": "Liberty Mutual Insurance",
-    "first_seen": "2026-10-29",
-    "id": "4466555098",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/solaria-labs-software-development-co-op-jan-june-2027-at-liberty-mutual-insurance-4466555098",
-    "location": "Boston, MA",
-    "posted": "2026-10-29",
-    "title": "Solaria Labs Software Development Co-op (Jan - June 2027)"
-  },
-  "4466557740": {
-    "apply_url": "https://www.linkedin.com/jobs/view/intern-engineering-adas-perception-features-at-magna-international-4466557740",
-    "category": "Software Engineering",
-    "company": "Magna International",
-    "first_seen": "2026-10-29",
-    "id": "4466557740",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-engineering-adas-perception-features-at-magna-international-4466557740",
-    "location": "Auburn Hills, MI",
-    "posted": "2026-10-29",
-    "title": "Intern - Engineering ADAS Perception Features"
-  },
-  "4466580693": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineering-intern-at-trane-technologies-4466580693",
-    "category": "Software Engineering",
-    "company": "Trane Technologies",
-    "first_seen": "2026-10-29",
-    "id": "4466580693",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-engineering-intern-at-trane-technologies-4466580693",
-    "location": "St Paul, MN",
-    "posted": "2026-10-29",
-    "title": "Software Development Engineering Intern"
-  },
   "4466597016": {
     "apply_url": "https://www.linkedin.com/jobs/view/2027-information-engineering-systems-intern-at-mercury-systems-4466597016",
     "category": "Software Engineering",
@@ -2253,17 +2264,6 @@
     "location": "New York, NY",
     "posted": "2026-11-11",
     "title": "Software Engineering Intern, 2028 Grads"
-  },
-  "4466887436": {
-    "apply_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-summer-2027-at-enterprise-mobility-4466887436",
-    "category": "Software Engineering",
-    "company": "Enterprise Mobility",
-    "first_seen": "2026-10-29",
-    "id": "4466887436",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-summer-2027-at-enterprise-mobility-4466887436",
-    "location": "St Louis, MO",
-    "posted": "2026-10-29",
-    "title": "Intern - Software Engineer, Summer 2027"
   },
   "4466933868": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-st-pete-site-at-acron-aviation-4466933868",
@@ -2440,50 +2440,6 @@
     "location": "Charlotte, NC",
     "posted": "2026-11-18",
     "title": "Summer 2027: Software Engineering Intern - Full Stack"
-  },
-  "4467729470": {
-    "apply_url": "https://www.linkedin.com/jobs/view/core-engineering-intern-at-etched-4467729470",
-    "category": "Software Engineering",
-    "company": "Etched",
-    "first_seen": "2026-10-29",
-    "id": "4467729470",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/core-engineering-intern-at-etched-4467729470",
-    "location": "San Jose, CA",
-    "posted": "2026-10-29",
-    "title": "Core Engineering Intern"
-  },
-  "4467774654": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-developer-intern-aviation-federal-kansas-city-at-burns-mcdonnell-4467774654",
-    "category": "Software Engineering",
-    "company": "Burns & McDonnell",
-    "first_seen": "2026-10-29",
-    "id": "4467774654",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-developer-intern-aviation-federal-kansas-city-at-burns-mcdonnell-4467774654",
-    "location": "Kansas City, MO",
-    "posted": "2026-10-29",
-    "title": "Software Developer Intern - Aviation & Federal (Kansas City)"
-  },
-  "4467798523": {
-    "apply_url": "https://www.linkedin.com/jobs/view/summer-2027-software-engineering-intern-full-stack-at-intuit-4467798523",
-    "category": "Software Engineering",
-    "company": "Intuit",
-    "first_seen": "2026-10-29",
-    "id": "4467798523",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/summer-2027-software-engineering-intern-full-stack-at-intuit-4467798523",
-    "location": "New York, NY",
-    "posted": "2026-10-29",
-    "title": "Summer 2027: Software Engineering Intern - Full Stack"
-  },
-  "4467976307": {
-    "apply_url": "https://www.linkedin.com/jobs/view/reactor-software-engineering-intern-summer-2027-at-antares-4467976307",
-    "category": "Software Engineering",
-    "company": "Antares",
-    "first_seen": "2026-10-29",
-    "id": "4467976307",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/reactor-software-engineering-intern-summer-2027-at-antares-4467976307",
-    "location": "Los Angeles, CA",
-    "posted": "2026-10-29",
-    "title": "Reactor Software Engineering Intern - Summer 2027"
   },
   "4467985963": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-cnh-4467985963",
@@ -2705,28 +2661,6 @@
     "posted": "2026-11-20",
     "title": "Software Engineering Intern (Device Team) - Summer 2027"
   },
-  "4468257655": {
-    "apply_url": "https://www.linkedin.com/jobs/view/it-developer-intern-summer-2027-at-bass-pro-shops-4468257655",
-    "category": "Software Engineering",
-    "company": "Bass Pro Shops",
-    "first_seen": "2026-10-29",
-    "id": "4468257655",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/it-developer-intern-summer-2027-at-bass-pro-shops-4468257655",
-    "location": "Springfield, MO",
-    "posted": "2026-10-29",
-    "title": "IT Developer Intern Summer 2027"
-  },
-  "4468282532": {
-    "apply_url": "https://www.linkedin.com/jobs/view/engineering-intern-summer-2027-at-decagon-4468282532",
-    "category": "Software Engineering",
-    "company": "Decagon",
-    "first_seen": "2026-10-29",
-    "id": "4468282532",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/engineering-intern-summer-2027-at-decagon-4468282532",
-    "location": "San Francisco, CA",
-    "posted": "2026-10-29",
-    "title": "Engineering Intern (Summer 2027)"
-  },
   "4468292698": {
     "apply_url": "https://www.linkedin.com/jobs/view/web-developer-internship-at-webfx-4468292698",
     "category": "Software Engineering",
@@ -2737,17 +2671,6 @@
     "location": "Harrisburg, PA",
     "posted": "2026-10-30",
     "title": "Web Developer Internship"
-  },
-  "4468296586": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-raytheon-4468296586",
-    "category": "Software Engineering",
-    "company": "Raytheon",
-    "first_seen": "2026-10-29",
-    "id": "4468296586",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-raytheon-4468296586",
-    "location": "Tucson, AZ",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern"
   },
   "4468403144": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-internship-summer-2027-at-qualcomm-4468403144",
@@ -3145,17 +3068,6 @@
     "posted": "2026-11-22",
     "title": "Systems Engineer - Summer/Fall Co-op 2027 - (Onsite)"
   },
-  "4469891340": {
-    "apply_url": "https://www.linkedin.com/jobs/view/internship-mdl-engineer-at-infineon-technologies-4469891340",
-    "category": "Software Engineering",
-    "company": "Infineon Technologies",
-    "first_seen": "2026-10-29",
-    "id": "4469891340",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/internship-mdl-engineer-at-infineon-technologies-4469891340",
-    "location": "Lexington, KY",
-    "posted": "2026-10-29",
-    "title": "Internship - MDL Engineer"
-  },
   "4469981991": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-enterprise-applications-spring-2027-co-op-at-rivian-4469981991",
     "category": "Software Engineering",
@@ -3211,6 +3123,17 @@
     "posted": "2026-11-24",
     "title": "Graduate Student Intern - Software Engineering"
   },
+  "4470000541": {
+    "apply_url": "https://www.linkedin.com/jobs/view/intern-data-engineer-efm-it-summer-2027-at-enterprise-fleet-management-4470000541",
+    "category": "Software Engineering",
+    "company": "Enterprise Fleet Management",
+    "first_seen": "2026-11-29",
+    "id": "4470000541",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-data-engineer-efm-it-summer-2027-at-enterprise-fleet-management-4470000541",
+    "location": "St Louis, MO",
+    "posted": "2026-11-29",
+    "title": "Intern - Data Engineer (EFM IT), Summer 2027"
+  },
   "4470007425": {
     "apply_url": "https://www.linkedin.com/jobs/view/wavelogic-software-intern-spring-2027-at-ciena-4470007425",
     "category": "Software Engineering",
@@ -3254,6 +3177,28 @@
     "location": "Westlake, OH",
     "posted": "2026-11-27",
     "title": "ETS - Platform Engineering Intern"
+  },
+  "4470134705": {
+    "apply_url": "https://www.linkedin.com/jobs/view/applications-engineering-intern-at-kla-4470134705",
+    "category": "Software Engineering",
+    "company": "KLA",
+    "first_seen": "2026-11-29",
+    "id": "4470134705",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/applications-engineering-intern-at-kla-4470134705",
+    "location": "Milpitas, CA",
+    "posted": "2026-11-29",
+    "title": "Applications Engineering Intern"
+  },
+  "4470163961": {
+    "apply_url": "https://www.linkedin.com/jobs/view/application-developer-co-op-at-greenheck-group-4470163961",
+    "category": "Software Engineering",
+    "company": "Greenheck Group",
+    "first_seen": "2026-11-29",
+    "id": "4470163961",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/application-developer-co-op-at-greenheck-group-4470163961",
+    "location": "Schofield, WI",
+    "posted": "2026-11-29",
+    "title": "Application Developer Co-op"
   },
   "4470230901": {
     "apply_url": "https://www.linkedin.com/jobs/view/2027-summer-intern-ms-phd-software-engineer-simulation-evaluation-ml-model-at-waymo-4470230901",
@@ -3299,6 +3244,17 @@
     "posted": "2026-11-03",
     "title": "Software Engineering Intern - Product Lifecycle Management (Spring 2027 Co-Op)"
   },
+  "4470397973": {
+    "apply_url": "https://www.linkedin.com/jobs/view/2027-summer-intern-ms-phd-systems-engineer-autonomous-vehicle-networks-diagnostics-at-waymo-4470397973",
+    "category": "Software Engineering",
+    "company": "Waymo",
+    "first_seen": "2026-11-29",
+    "id": "4470397973",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/2027-summer-intern-ms-phd-systems-engineer-autonomous-vehicle-networks-diagnostics-at-waymo-4470397973",
+    "location": "Mountain View, CA",
+    "posted": "2026-11-29",
+    "title": "2027 Summer Intern, MS/PhD, Systems Engineer, Autonomous Vehicle Networks & Diagnostics"
+  },
   "4470477973": {
     "apply_url": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-intern-summer-2027-at-rippling-4470477973",
     "category": "Software Engineering",
@@ -3321,6 +3277,17 @@
     "posted": "2026-11-27",
     "title": "Machine Learning Software Engineer Intern - Summer 2027"
   },
+  "4470504658": {
+    "apply_url": "https://www.linkedin.com/jobs/view/summer-2027-engineering-internship-electrical-at-mach-industries-4470504658",
+    "category": "Software Engineering",
+    "company": "Mach Industries",
+    "first_seen": "2026-11-29",
+    "id": "4470504658",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/summer-2027-engineering-internship-electrical-at-mach-industries-4470504658",
+    "location": "Huntington Beach, CA",
+    "posted": "2026-11-29",
+    "title": "Summer 2027 Engineering Internship, Electrical"
+  },
   "4470512300": {
     "apply_url": "https://www.linkedin.com/jobs/view/summer-2027-engineering-internship-aerospace-at-mach-industries-4470512300",
     "category": "Software Engineering",
@@ -3331,6 +3298,17 @@
     "location": "Huntington Beach, CA",
     "posted": "2026-11-28",
     "title": "Summer 2027 Engineering Internship, Aerospace"
+  },
+  "4470521113": {
+    "apply_url": "https://www.linkedin.com/jobs/view/summer-2027-engineering-internship-software-gnc-at-mach-industries-4470521113",
+    "category": "Software Engineering",
+    "company": "Mach Industries",
+    "first_seen": "2026-11-29",
+    "id": "4470521113",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/summer-2027-engineering-internship-software-gnc-at-mach-industries-4470521113",
+    "location": "Huntington Beach, CA",
+    "posted": "2026-11-29",
+    "title": "Summer 2027 Engineering Internship, Software/GNC"
   },
   "4470613861": {
     "apply_url": "https://www.linkedin.com/jobs/view/intern-junior-python-developer-at-ametek-4470613861",
@@ -3397,6 +3375,28 @@
     "location": "Mountain View, CA",
     "posted": "2026-11-07",
     "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning"
+  },
+  "4470745405": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-development-intern-at-hdr-4470745405",
+    "category": "Software Engineering",
+    "company": "HDR",
+    "first_seen": "2026-11-29",
+    "id": "4470745405",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-intern-at-hdr-4470745405",
+    "location": "Omaha, NE",
+    "posted": "2026-11-29",
+    "title": "Software Development Intern"
+  },
+  "4470754443": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-solutions-phd-intern-new-2027-at-intel-4470754443",
+    "category": "Software Engineering",
+    "company": "Intel",
+    "first_seen": "2026-11-29",
+    "id": "4470754443",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-solutions-phd-intern-new-2027-at-intel-4470754443",
+    "location": "Hillsboro, OR",
+    "posted": "2026-11-29",
+    "title": "Software Solutions PhD Intern New 2027"
   },
   "4470984232": {
     "apply_url": "https://www.linkedin.com/jobs/view/co-op-software-engineer-at-symbotic-4470984232",
@@ -3508,6 +3508,17 @@
     "posted": "2026-11-28",
     "title": "Software Engineer Intern, Mobile (Winter 2027)"
   },
+  "4471690455": {
+    "apply_url": "https://www.linkedin.com/jobs/view/security-engineer-intern-2027-summer-u-s-at-atlassian-4471690455",
+    "category": "Software Engineering",
+    "company": "Atlassian",
+    "first_seen": "2026-11-29",
+    "id": "4471690455",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/security-engineer-intern-2027-summer-u-s-at-atlassian-4471690455",
+    "location": "Seattle, WA",
+    "posted": "2026-11-29",
+    "title": "Security Engineer Intern, 2027 Summer U.S."
+  },
   "4471697056": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-mobile-winter-2027-at-notion-4471697056",
     "category": "Software Engineering",
@@ -3551,6 +3562,61 @@
     "location": "Atlanta, GA",
     "posted": "2026-11-11",
     "title": "Finance AI Engineering Intern - Onsite"
+  },
+  "4472002130": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc-at-amazon-4472002130",
+    "category": "Software Engineering",
+    "company": "Amazon",
+    "first_seen": "2026-11-29",
+    "id": "4472002130",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc-at-amazon-4472002130",
+    "location": "Arlington, VA",
+    "posted": "2026-11-29",
+    "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)"
+  },
+  "4472005104": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc-at-amazon-4472005104",
+    "category": "Software Engineering",
+    "company": "Amazon",
+    "first_seen": "2026-11-29",
+    "id": "4472005104",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc-at-amazon-4472005104",
+    "location": "Denver, CO",
+    "posted": "2026-11-29",
+    "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)"
+  },
+  "4472006089": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc-at-amazon-4472006089",
+    "category": "Software Engineering",
+    "company": "Amazon",
+    "first_seen": "2026-11-29",
+    "id": "4472006089",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc-at-amazon-4472006089",
+    "location": "Jessup, MD",
+    "posted": "2026-11-29",
+    "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)"
+  },
+  "4472039311": {
+    "apply_url": "https://www.linkedin.com/jobs/view/controls-engineering-intern-at-convergix-automation-solutions-4472039311",
+    "category": "Software Engineering",
+    "company": "CONVERGIX Automation Solutions",
+    "first_seen": "2026-11-29",
+    "id": "4472039311",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/controls-engineering-intern-at-convergix-automation-solutions-4472039311",
+    "location": "Fayetteville, AR",
+    "posted": "2026-11-29",
+    "title": "Controls Engineering Intern"
+  },
+  "4472081272": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-at-motorola-solutions-4472081272",
+    "category": "Software Engineering",
+    "company": "Motorola Solutions",
+    "first_seen": "2026-11-29",
+    "id": "4472081272",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-at-motorola-solutions-4472081272",
+    "location": "Illinois, United States",
+    "posted": "2026-11-29",
+    "title": "Software Engineer Intern - Summer 2027"
   },
   "4472107332": {
     "apply_url": "https://www.linkedin.com/jobs/view/intern-data-engineering-at-itron-inc-4472107332",
@@ -3750,28 +3816,6 @@
     "posted": "2026-11-14",
     "title": "University - 2027 Summer Games Software Developer Intern - Huntsville, AL"
   },
-  "4474457691": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-iii-summer-2027-onsite-at-bae-systems-inc-4474457691",
-    "category": "Software Engineering",
-    "company": "BAE Systems, Inc.",
-    "first_seen": "2026-10-29",
-    "id": "4474457691",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-iii-summer-2027-onsite-at-bae-systems-inc-4474457691",
-    "location": "Fort Wayne, IN",
-    "posted": "2026-10-29",
-    "title": "Software Engineering Intern III, Summer 2027 (Onsite)"
-  },
-  "4474480880": {
-    "apply_url": "https://www.linkedin.com/jobs/view/product-engineer-intern-at-happyrobot-4474480880",
-    "category": "Software Engineering",
-    "company": "HappyRobot",
-    "first_seen": "2026-10-29",
-    "id": "4474480880",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/product-engineer-intern-at-happyrobot-4474480880",
-    "location": "San Francisco, CA",
-    "posted": "2026-10-29",
-    "title": "Product Engineer Intern"
-  },
   "4474551542": {
     "apply_url": "https://www.linkedin.com/jobs/view/network-software-development-engineer-intern-network-switch-2027-summer-at-bytedance-4474551542",
     "category": "Software Engineering",
@@ -3948,39 +3992,6 @@
     "posted": "2026-11-19",
     "title": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA)"
   },
-  "4475480733": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-internship-at-idemia-public-security-4475480733",
-    "category": "Software Engineering",
-    "company": "IDEMIA Public Security",
-    "first_seen": "2026-10-29",
-    "id": "4475480733",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-internship-at-idemia-public-security-4475480733",
-    "location": "Reston, VA",
-    "posted": "2026-10-29",
-    "title": "Software Engineering Internship"
-  },
-  "4475485975": {
-    "apply_url": "https://www.linkedin.com/jobs/view/versant-summer-internships-technology-product-design-engineering-golfnow-full-swing-rotten-tomatoes-fandango-at-versant-media-4475485975",
-    "category": "Software Engineering",
-    "company": "Versant Media",
-    "first_seen": "2026-10-29",
-    "id": "4475485975",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/versant-summer-internships-technology-product-design-engineering-golfnow-full-swing-rotten-tomatoes-fandango-at-versant-media-4475485975",
-    "location": "Orlando, FL",
-    "posted": "2026-10-29",
-    "title": "Versant Summer Internships: Technology, Product, Design & Engineering (GolfNow, Full Swing, Rotten Tomatoes, Fandango)"
-  },
-  "4475498976": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-docusign-4475498976",
-    "category": "Software Engineering",
-    "company": "Docusign",
-    "first_seen": "2026-10-29",
-    "id": "4475498976",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-docusign-4475498976",
-    "location": "Seattle, WA",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern"
-  },
   "4475629229": {
     "apply_url": "https://www.linkedin.com/jobs/view/2027-summer-intern-electrical-engineer-bs-ms-degree-santa-clara-at-applied-materials-4475629229",
     "category": "Software Engineering",
@@ -3991,61 +4002,6 @@
     "location": "Santa Clara, CA",
     "posted": "2026-11-01",
     "title": "2027 Summer Intern - Electrical Engineer - BS/MS Degree, (Santa Clara)"
-  },
-  "4475700317": {
-    "apply_url": "https://www.linkedin.com/jobs/view/versant-summer-internships-technology-product-design-engineering-golfnow-full-swing-rotten-tomatoes-fandango-at-versant-media-4475700317",
-    "category": "Software Engineering",
-    "company": "Versant Media",
-    "first_seen": "2026-10-29",
-    "id": "4475700317",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/versant-summer-internships-technology-product-design-engineering-golfnow-full-swing-rotten-tomatoes-fandango-at-versant-media-4475700317",
-    "location": "Carlsbad, CA",
-    "posted": "2026-10-29",
-    "title": "Versant Summer Internships: Technology, Product, Design & Engineering (GolfNow, Full Swing, Rotten Tomatoes, Fandango)"
-  },
-  "4475701956": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-docusign-4475701956",
-    "category": "Software Engineering",
-    "company": "Docusign",
-    "first_seen": "2026-10-29",
-    "id": "4475701956",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-docusign-4475701956",
-    "location": "Seattle, WA",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern"
-  },
-  "4475727645": {
-    "apply_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-intern-e-commerce-recommendation-video-2027-start-phd%EF%BC%89-at-tiktok-4475727645",
-    "category": "Software Engineering",
-    "company": "TikTok",
-    "first_seen": "2026-10-29",
-    "id": "4475727645",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-intern-e-commerce-recommendation-video-2027-start-phd%EF%BC%89-at-tiktok-4475727645",
-    "location": "San Jose, CA",
-    "posted": "2026-10-29",
-    "title": "Machine Learning Engineer Intern (E-Commerce Recommendation Video) - 2027 Start (PhD\uff09"
-  },
-  "4475773277": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-labs-summer-2027-at-doordash-4475773277",
-    "category": "Software Engineering",
-    "company": "DoorDash",
-    "first_seen": "2026-10-29",
-    "id": "4475773277",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-labs-summer-2027-at-doordash-4475773277",
-    "location": "San Francisco, CA",
-    "posted": "2026-10-29",
-    "title": "Software Engineer, Intern - Labs (Summer 2027)"
-  },
-  "4475777152": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-labs-summer-2027-at-doordash-4475777152",
-    "category": "Software Engineering",
-    "company": "DoorDash",
-    "first_seen": "2026-10-29",
-    "id": "4475777152",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-labs-summer-2027-at-doordash-4475777152",
-    "location": "Sunnyvale, CA",
-    "posted": "2026-10-29",
-    "title": "Software Engineer, Intern - Labs (Summer 2027)"
   },
   "4475985149": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-modmed-4475985149",
@@ -4133,17 +4089,6 @@
     "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-meta-4476585579",
     "location": "Bellevue, WA",
     "posted": "2026-11-18",
-    "title": "Software Engineering Intern"
-  },
-  "4476591211": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-meta-4476591211",
-    "category": "Software Engineering",
-    "company": "Meta",
-    "first_seen": "2026-10-29",
-    "id": "4476591211",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-meta-4476591211",
-    "location": "New York, NY",
-    "posted": "2026-10-29",
     "title": "Software Engineering Intern"
   },
   "4476595061": {
@@ -4311,17 +4256,6 @@
     "posted": "2026-11-22",
     "title": "AI-Driven Physical Design Engineering (PhD Intern)"
   },
-  "4476929749": {
-    "apply_url": "https://www.linkedin.com/jobs/view/summer-2027-internship-program-%E2%80%93-software-engineering-intern-at-dow-jones-4476929749",
-    "category": "Software Engineering",
-    "company": "Dow Jones",
-    "first_seen": "2026-10-29",
-    "id": "4476929749",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/summer-2027-internship-program-%E2%80%93-software-engineering-intern-at-dow-jones-4476929749",
-    "location": "New York, NY",
-    "posted": "2026-10-29",
-    "title": "Summer 2027 Internship Program \u2013 Software Engineering Intern"
-  },
   "4477042691": {
     "apply_url": "https://www.linkedin.com/jobs/view/humana-technology-internship-%E2%80%93-summer-2027-society-of-women-engineers-conference-2026-at-humana-4477042691",
     "category": "Software Engineering",
@@ -4332,50 +4266,6 @@
     "location": "Arlington, VA",
     "posted": "2026-11-05",
     "title": "Humana Technology Internship \u2013 Summer 2027 - Society of Women Engineers Conference 2026"
-  },
-  "4477138357": {
-    "apply_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-intern-monetization-technology-ads-core-global-2027-summer-at-tiktok-4477138357",
-    "category": "Software Engineering",
-    "company": "TikTok",
-    "first_seen": "2026-10-29",
-    "id": "4477138357",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-intern-monetization-technology-ads-core-global-2027-summer-at-tiktok-4477138357",
-    "location": "San Jose, CA",
-    "posted": "2026-10-29",
-    "title": "Machine Learning Engineer Intern (Monetization Technology - Ads Core Global) - 2027 Summer"
-  },
-  "4477154784": {
-    "apply_url": "https://www.linkedin.com/jobs/view/data-engineer-internship-2027-us-at-amazon-4477154784",
-    "category": "Software Engineering",
-    "company": "Amazon",
-    "first_seen": "2026-10-29",
-    "id": "4477154784",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/data-engineer-internship-2027-us-at-amazon-4477154784",
-    "location": "Seattle, WA",
-    "posted": "2026-10-29",
-    "title": "Data Engineer Internship - 2027 (US)"
-  },
-  "4477164368": {
-    "apply_url": "https://www.linkedin.com/jobs/view/business-intelligence-engineer-internship-2027-us-at-amazon-4477164368",
-    "category": "Software Engineering",
-    "company": "Amazon",
-    "first_seen": "2026-10-29",
-    "id": "4477164368",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/business-intelligence-engineer-internship-2027-us-at-amazon-4477164368",
-    "location": "Seattle, WA",
-    "posted": "2026-10-29",
-    "title": "Business Intelligence Engineer Internship - 2027 (US)"
-  },
-  "4477178731": {
-    "apply_url": "https://www.linkedin.com/jobs/view/systems-engineer-intern-summer-2027-canton-ms-at-nissan-motor-corporation-4477178731",
-    "category": "Software Engineering",
-    "company": "Nissan Motor Corporation",
-    "first_seen": "2026-10-29",
-    "id": "4477178731",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/systems-engineer-intern-summer-2027-canton-ms-at-nissan-motor-corporation-4477178731",
-    "location": "Canton, MS",
-    "posted": "2026-10-29",
-    "title": "Systems Engineer Intern - Summer 2027 - Canton, MS"
   },
   "4477209660": {
     "apply_url": "https://www.linkedin.com/jobs/view/intern-it-software-engineer-at-micron-technology-4477209660",
@@ -4575,6 +4465,17 @@
     "posted": "2026-11-21",
     "title": "Embedded Software - Engineering Intern"
   },
+  "4477711906": {
+    "apply_url": "https://www.linkedin.com/jobs/view/intern-software-engineering-at-the-waldinger-corporation-4477711906",
+    "category": "Software Engineering",
+    "company": "The Waldinger Corporation",
+    "first_seen": "2026-11-29",
+    "id": "4477711906",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-software-engineering-at-the-waldinger-corporation-4477711906",
+    "location": "Des Moines, IA",
+    "posted": "2026-11-29",
+    "title": "Intern - Software Engineering"
+  },
   "4477725099": {
     "apply_url": "https://www.linkedin.com/jobs/view/research-engineering-intern-iv-summer-2027-onsite-at-bae-systems-inc-4477725099",
     "category": "Software Engineering",
@@ -4585,6 +4486,17 @@
     "location": "Merrimack, NH",
     "posted": "2026-11-28",
     "title": "Research Engineering Intern IV, Summer 2027 (Onsite)"
+  },
+  "4477782468": {
+    "apply_url": "https://www.linkedin.com/jobs/view/production-systems-engineering-intern-at-meta-4477782468",
+    "category": "Software Engineering",
+    "company": "Meta",
+    "first_seen": "2026-11-29",
+    "id": "4477782468",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/production-systems-engineering-intern-at-meta-4477782468",
+    "location": "Menlo Park, CA",
+    "posted": "2026-11-29",
+    "title": "Production Systems Engineering Intern"
   },
   "4477817943": {
     "apply_url": "https://www.linkedin.com/jobs/view/forward-deployed-engineer-intern-hr-technology-at-coinbase-4477817943",
@@ -5026,6 +4938,17 @@
     "posted": "2026-11-26",
     "title": "Manufacturing Software Engineer Intern - Winter 2027"
   },
+  "4479639559": {
+    "apply_url": "https://www.linkedin.com/jobs/view/engineering-intern-technical-program-management-spring-2027-co-op-at-rivian-4479639559",
+    "category": "Software Engineering",
+    "company": "Rivian",
+    "first_seen": "2026-11-29",
+    "id": "4479639559",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/engineering-intern-technical-program-management-spring-2027-co-op-at-rivian-4479639559",
+    "location": "Palo Alto, CA",
+    "posted": "2026-11-29",
+    "title": "Engineering Intern - Technical Program Management (Spring 2027 Co-op)"
+  },
   "4479676601": {
     "apply_url": "https://www.linkedin.com/jobs/view/data-analytics-engineering-intern-summer-2027-at-veeam-software-4479676601",
     "category": "Software Engineering",
@@ -5323,17 +5246,6 @@
     "posted": "2026-11-13",
     "title": "AI/ML Engineering Intern"
   },
-  "4482017101": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-internship-summer-2027-at-flightsafety-international-4482017101",
-    "category": "Software Engineering",
-    "company": "FlightSafety International",
-    "first_seen": "2026-10-29",
-    "id": "4482017101",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-internship-summer-2027-at-flightsafety-international-4482017101",
-    "location": "Tulsa Metropolitan Area",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Internship - Summer 2027"
-  },
   "4482026494": {
     "apply_url": "https://www.linkedin.com/jobs/view/engineering-intern-devops-summer-2027-at-vontier-4482026494",
     "category": "Software Engineering",
@@ -5388,17 +5300,6 @@
     "location": "Milpitas, CA",
     "posted": "2026-11-20",
     "title": "Software Engineer Intern"
-  },
-  "4483095285": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-developer-intern-at-leidos-4483095285",
-    "category": "Software Engineering",
-    "company": "Leidos",
-    "first_seen": "2026-10-30",
-    "id": "4483095285",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-developer-intern-at-leidos-4483095285",
-    "location": "Annapolis Junction, MD",
-    "posted": "2026-10-29",
-    "title": "Software Developer Intern"
   },
   "4483097563": {
     "apply_url": "https://www.linkedin.com/jobs/view/summer-2027-internship-%E2%80%93-test-engineering-at-loft-orbital-4483097563",
@@ -5785,39 +5686,6 @@
     "posted": "2026-11-02",
     "title": "2027 Summer Internship (US) - Software/AI Engineer (Handheld Mobile Computers)"
   },
-  "4484559863": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-development-intern-at-northpoint-development-4484559863",
-    "category": "Software Engineering",
-    "company": "NorthPoint Development",
-    "first_seen": "2026-10-30",
-    "id": "4484559863",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-development-intern-at-northpoint-development-4484559863",
-    "location": "Kansas City, MO",
-    "posted": "2026-10-29",
-    "title": "Software Development Intern"
-  },
-  "4484566214": {
-    "apply_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-full-stack-at-the-bernard-group-inc-4484566214",
-    "category": "Software Engineering",
-    "company": "The Bernard Group, Inc.",
-    "first_seen": "2026-10-30",
-    "id": "4484566214",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-full-stack-at-the-bernard-group-inc-4484566214",
-    "location": "Chanhassen, MN",
-    "posted": "2026-10-29",
-    "title": "Intern, Software Engineer (Full Stack)"
-  },
-  "4484567702": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-product-analyst-intern-at-idemia-public-security-4484567702",
-    "category": "Software Engineering",
-    "company": "IDEMIA Public Security",
-    "first_seen": "2026-10-30",
-    "id": "4484567702",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-product-analyst-intern-at-idemia-public-security-4484567702",
-    "location": "Reston, VA",
-    "posted": "2026-10-29",
-    "title": "Software Product Analyst Intern"
-  },
   "4484568625": {
     "apply_url": "https://www.linkedin.com/jobs/view/intern-data-engineer-at-gm-financial-4484568625",
     "category": "Software Engineering",
@@ -5828,28 +5696,6 @@
     "location": "Arlington, TX",
     "posted": "2026-11-20",
     "title": "Intern - Data Engineer"
-  },
-  "4484569884": {
-    "apply_url": "https://www.linkedin.com/jobs/view/ai-software-engineering-summer-intern-at-sproutsai-4484569884",
-    "category": "Software Engineering",
-    "company": "SproutsAI",
-    "first_seen": "2026-10-30",
-    "id": "4484569884",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/ai-software-engineering-summer-intern-at-sproutsai-4484569884",
-    "location": "Palo Alto, CA",
-    "posted": "2026-10-29",
-    "title": "AI Software Engineering Summer Intern"
-  },
-  "4484578517": {
-    "apply_url": "https://www.linkedin.com/jobs/view/intern-customer-response-engineering-at-rockwell-automation-4484578517",
-    "category": "Software Engineering",
-    "company": "Rockwell Automation",
-    "first_seen": "2026-10-30",
-    "id": "4484578517",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-customer-response-engineering-at-rockwell-automation-4484578517",
-    "location": "Cleveland, OH",
-    "posted": "2026-10-29",
-    "title": "Intern, Customer Response Engineering"
   },
   "4484579794": {
     "apply_url": "https://www.linkedin.com/jobs/view/intern-systems-software-engineering-at-samsung-semiconductor-4484579794",
@@ -5862,17 +5708,6 @@
     "posted": "2026-10-30",
     "title": "Intern, Systems Software Engineering"
   },
-  "4484583073": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-jan-2027-at-westmag-4484583073",
-    "category": "Software Engineering",
-    "company": "Westmag",
-    "first_seen": "2026-10-30",
-    "id": "4484583073",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-jan-2027-at-westmag-4484583073",
-    "location": "South San Francisco, CA",
-    "posted": "2026-10-29",
-    "title": "Software Engineer - Intern (Jan 2027)"
-  },
   "4484586961": {
     "apply_url": "https://www.linkedin.com/jobs/view/compiler-software-engineering-intern-summer-2027-at-nvidia-4484586961",
     "category": "Software Engineering",
@@ -5883,17 +5718,6 @@
     "location": "Redmond, WA",
     "posted": "2026-11-20",
     "title": "Compiler Software Engineering Intern - Summer 2027"
-  },
-  "4484589147": {
-    "apply_url": "https://www.linkedin.com/jobs/view/intern-ai-software-engineering-at-rockwell-automation-4484589147",
-    "category": "Software Engineering",
-    "company": "Rockwell Automation",
-    "first_seen": "2026-10-30",
-    "id": "4484589147",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-ai-software-engineering-at-rockwell-automation-4484589147",
-    "location": "Milwaukee, WI",
-    "posted": "2026-10-29",
-    "title": "Intern, AI Software Engineering"
   },
   "4484601453": {
     "apply_url": "https://www.linkedin.com/jobs/view/2027-software-engineering-grad-intern-at-the-aerospace-corporation-4484601453",
@@ -6060,17 +5884,6 @@
     "posted": "2026-11-02",
     "title": "Summer Intern - Software Systems Engineering"
   },
-  "4484758706": {
-    "apply_url": "https://www.linkedin.com/jobs/view/summer-2027-assoc-ai-engineer-internship-at-t-mobile-4484758706",
-    "category": "Software Engineering",
-    "company": "T-Mobile",
-    "first_seen": "2026-10-29",
-    "id": "4484758706",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/summer-2027-assoc-ai-engineer-internship-at-t-mobile-4484758706",
-    "location": "Frisco, TX",
-    "posted": "2026-10-29",
-    "title": "Summer 2027 Assoc AI Engineer Internship"
-  },
   "4484758881": {
     "apply_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-cpu-profiler-ntd-at-nintendo-4484758881",
     "category": "Software Engineering",
@@ -6081,83 +5894,6 @@
     "location": "Redmond, WA",
     "posted": "2026-11-19",
     "title": "Intern - Software Engineer, CPU Profiler (NTD)"
-  },
-  "4484759981": {
-    "apply_url": "https://www.linkedin.com/jobs/view/r-d-software-design-intern-at-boston-scientific-4484759981",
-    "category": "Software Engineering",
-    "company": "Boston Scientific",
-    "first_seen": "2026-10-29",
-    "id": "4484759981",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/r-d-software-design-intern-at-boston-scientific-4484759981",
-    "location": "Arden Hills, MN",
-    "posted": "2026-10-29",
-    "title": "R&D Software Design Intern"
-  },
-  "4484765804": {
-    "apply_url": "https://www.linkedin.com/jobs/view/internship-software-development-engineer-in-test-at-asml-4484765804",
-    "category": "Software Engineering",
-    "company": "ASML",
-    "first_seen": "2026-10-29",
-    "id": "4484765804",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/internship-software-development-engineer-in-test-at-asml-4484765804",
-    "location": "San Diego, CA",
-    "posted": "2026-10-29",
-    "title": "Internship- Software Development Engineer in Test"
-  },
-  "4484770273": {
-    "apply_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-multimedia-ntd-at-nintendo-4484770273",
-    "category": "Software Engineering",
-    "company": "Nintendo",
-    "first_seen": "2026-10-29",
-    "id": "4484770273",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-multimedia-ntd-at-nintendo-4484770273",
-    "location": "Redmond, WA",
-    "posted": "2026-10-29",
-    "title": "Intern - Software Engineer, Multimedia (NTD)"
-  },
-  "4484771175": {
-    "apply_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-audio-ntd-at-nintendo-4484771175",
-    "category": "Software Engineering",
-    "company": "Nintendo",
-    "first_seen": "2026-10-29",
-    "id": "4484771175",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-audio-ntd-at-nintendo-4484771175",
-    "location": "Redmond, WA",
-    "posted": "2026-10-29",
-    "title": "Intern - Software Engineer, Audio (NTD)"
-  },
-  "4484773488": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-steris-4484773488",
-    "category": "Software Engineering",
-    "company": "STERIS",
-    "first_seen": "2026-10-29",
-    "id": "4484773488",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-steris-4484773488",
-    "location": "Cooper City, FL",
-    "posted": "2026-10-29",
-    "title": "Software Engineering Intern - Summer 2027"
-  },
-  "4484775245": {
-    "apply_url": "https://www.linkedin.com/jobs/view/ui-ux-software-intern-summer-2027-at-systems-planning-analysis-4484775245",
-    "category": "Software Engineering",
-    "company": "Systems Planning & Analysis",
-    "first_seen": "2026-10-29",
-    "id": "4484775245",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/ui-ux-software-intern-summer-2027-at-systems-planning-analysis-4484775245",
-    "location": "Alexandria, VA",
-    "posted": "2026-10-29",
-    "title": "UI/UX Software Intern - Summer 2027"
-  },
-  "4484782075": {
-    "apply_url": "https://www.linkedin.com/jobs/view/mobile-app-developer-intern-at-sophinea-corporation-4484782075",
-    "category": "Software Engineering",
-    "company": "Sophinea Corporation",
-    "first_seen": "2026-10-29",
-    "id": "4484782075",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/mobile-app-developer-intern-at-sophinea-corporation-4484782075",
-    "location": "Manassas, VA",
-    "posted": "2026-10-29",
-    "title": "Mobile App Developer Intern"
   },
   "4484801282": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-summer-2027-30942-at-mission-technologies-a-division-of-hii-4484801282",
@@ -6213,83 +5949,6 @@
     "location": "Pittsburgh, PA",
     "posted": "2026-10-30",
     "title": "Full-Stack Software Development Intern"
-  },
-  "4484919159": {
-    "apply_url": "https://www.linkedin.com/jobs/view/ai-solutions-engineering-intern-at-boston-scientific-4484919159",
-    "category": "Software Engineering",
-    "company": "Boston Scientific",
-    "first_seen": "2026-10-29",
-    "id": "4484919159",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/ai-solutions-engineering-intern-at-boston-scientific-4484919159",
-    "location": "Arden Hills, MN",
-    "posted": "2026-10-29",
-    "title": "AI Solutions Engineering Intern"
-  },
-  "4484940742": {
-    "apply_url": "https://www.linkedin.com/jobs/view/data-science-engineering-intern-at-sallie-mae-4484940742",
-    "category": "Software Engineering",
-    "company": "Sallie Mae",
-    "first_seen": "2026-10-29",
-    "id": "4484940742",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/data-science-engineering-intern-at-sallie-mae-4484940742",
-    "location": "Arlington, VA",
-    "posted": "2026-10-29",
-    "title": "Data Science & Engineering Intern"
-  },
-  "4484953387": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-carlsbad-ca-at-l3harris-technologies-4484953387",
-    "category": "Software Engineering",
-    "company": "L3Harris Technologies",
-    "first_seen": "2026-10-29",
-    "id": "4484953387",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-carlsbad-ca-at-l3harris-technologies-4484953387",
-    "location": "Carlsbad, CA",
-    "posted": "2026-10-29",
-    "title": "Software Engineering Intern (Carlsbad, CA)"
-  },
-  "4484955152": {
-    "apply_url": "https://www.linkedin.com/jobs/view/data-science-engineering-intern-at-sallie-mae-4484955152",
-    "category": "Software Engineering",
-    "company": "Sallie Mae",
-    "first_seen": "2026-10-29",
-    "id": "4484955152",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/data-science-engineering-intern-at-sallie-mae-4484955152",
-    "location": "Newark, DE",
-    "posted": "2026-10-29",
-    "title": "Data Science & Engineering Intern"
-  },
-  "4484973699": {
-    "apply_url": "https://www.linkedin.com/jobs/view/systems-software-engineering-intern-at-two-six-technologies-4484973699",
-    "category": "Software Engineering",
-    "company": "Two Six Technologies",
-    "first_seen": "2026-10-29",
-    "id": "4484973699",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/systems-software-engineering-intern-at-two-six-technologies-4484973699",
-    "location": "Arlington, VA",
-    "posted": "2026-10-29",
-    "title": "Systems Software Engineering Intern"
-  },
-  "4484976336": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-co-op-at-jr-automation-4484976336",
-    "category": "Software Engineering",
-    "company": "JR Automation",
-    "first_seen": "2026-10-29",
-    "id": "4484976336",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-co-op-at-jr-automation-4484976336",
-    "location": "Liberty, SC",
-    "posted": "2026-10-29",
-    "title": "Software Engineering Co-op"
-  },
-  "4484993031": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-jm-family-enterprises-inc-4484993031",
-    "category": "Software Engineering",
-    "company": "JM Family Enterprises, Inc.",
-    "first_seen": "2026-10-29",
-    "id": "4484993031",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-jm-family-enterprises-inc-4484993031",
-    "location": "Miami-Fort Lauderdale Area",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern"
   },
   "4485007903": {
     "apply_url": "https://www.linkedin.com/jobs/view/internship-software-engineering-spring-2027-at-firefly-aerospace-4485007903",
@@ -6467,105 +6126,6 @@
     "posted": "2026-11-01",
     "title": "DevOps Engineer Intern"
   },
-  "4485218043": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-%E2%80%93-magic-bonus-calc-summer-2027-req%2343437-at-amway-4485218043",
-    "category": "Software Engineering",
-    "company": "Amway",
-    "first_seen": "2026-10-29",
-    "id": "4485218043",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-%E2%80%93-magic-bonus-calc-summer-2027-req%2343437-at-amway-4485218043",
-    "location": "Grand Rapids, MI",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern \u2013 MAGIC Bonus Calc, Summer 2027 (REQ#43437)"
-  },
-  "4485239335": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-skyworks-solutions-inc-4485239335",
-    "category": "Software Engineering",
-    "company": "Skyworks Solutions, Inc.",
-    "first_seen": "2026-10-30",
-    "id": "4485239335",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-skyworks-solutions-inc-4485239335",
-    "location": "Richardson, TX",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern"
-  },
-  "4485242301": {
-    "apply_url": "https://www.linkedin.com/jobs/view/arena-engineering-intern-summer-2027-at-ptc-4485242301",
-    "category": "Software Engineering",
-    "company": "PTC",
-    "first_seen": "2026-10-30",
-    "id": "4485242301",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/arena-engineering-intern-summer-2027-at-ptc-4485242301",
-    "location": "San Mateo County, CA",
-    "posted": "2026-10-29",
-    "title": "Arena Engineering Intern (Summer 2027)"
-  },
-  "4485242852": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-viasat-4485242852",
-    "category": "Software Engineering",
-    "company": "Viasat",
-    "first_seen": "2026-10-30",
-    "id": "4485242852",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-viasat-4485242852",
-    "location": "Germantown, MD",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern"
-  },
-  "4485250502": {
-    "apply_url": "https://www.linkedin.com/jobs/view/data-ai-engineering-intern-spring-2027-at-lbmc-4485250502",
-    "category": "Software Engineering",
-    "company": "LBMC",
-    "first_seen": "2026-10-30",
-    "id": "4485250502",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/data-ai-engineering-intern-spring-2027-at-lbmc-4485250502",
-    "location": "Brentwood, TN",
-    "posted": "2026-10-29",
-    "title": "Data & AI Engineering Intern - Spring 2027"
-  },
-  "4485251004": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-skyworks-solutions-inc-4485251004",
-    "category": "Software Engineering",
-    "company": "Skyworks Solutions, Inc.",
-    "first_seen": "2026-10-30",
-    "id": "4485251004",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-skyworks-solutions-inc-4485251004",
-    "location": "Bend, OR",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern"
-  },
-  "4485251560": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-c%23-at-garda-capital-partners-4485251560",
-    "category": "Software Engineering",
-    "company": "Garda Capital Partners",
-    "first_seen": "2026-10-30",
-    "id": "4485251560",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-c%23-at-garda-capital-partners-4485251560",
-    "location": "Wayzata, MN",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern (C#)"
-  },
-  "4485259134": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-collins-aerospace-4485259134",
-    "category": "Software Engineering",
-    "company": "Collins Aerospace",
-    "first_seen": "2026-10-30",
-    "id": "4485259134",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-collins-aerospace-4485259134",
-    "location": "Sterling, VA",
-    "posted": "2026-10-29",
-    "title": "Software Engineering Intern (Summer 2027)"
-  },
-  "4485267098": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-emerson-4485267098",
-    "category": "Software Engineering",
-    "company": "Emerson",
-    "first_seen": "2026-10-30",
-    "id": "4485267098",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-emerson-4485267098",
-    "location": "Austin, TX",
-    "posted": "2026-10-29",
-    "title": "Software Engineering Intern"
-  },
   "4485271427": {
     "apply_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-steris-4485271427",
     "category": "Software Engineering",
@@ -6587,17 +6147,6 @@
     "location": "Philadelphia, PA",
     "posted": "2026-10-30",
     "title": "Summer Intern: Platform Service Engineering"
-  },
-  "4485276007": {
-    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-meeboss-4485276007",
-    "category": "Software Engineering",
-    "company": "MeeBoss",
-    "first_seen": "2026-10-30",
-    "id": "4485276007",
-    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-meeboss-4485276007",
-    "location": "United States",
-    "posted": "2026-10-29",
-    "title": "Software Engineer Intern"
   },
   "4485277051": {
     "apply_url": "https://www.linkedin.com/jobs/view/intern-software-engineer-connectivity-ntd-at-nintendo-4485277051",
@@ -16004,6 +15553,17 @@
     "posted": "2026-11-28",
     "title": "Firmware Engineering Intern"
   },
+  "4494274908": {
+    "apply_url": "https://www.linkedin.com/jobs/view/video-game-production-coordinator-intern-at-nexora-solutions-4494274908",
+    "category": "Game Design",
+    "company": "Nexora Solutions",
+    "first_seen": "2026-11-29",
+    "id": "4494274908",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/video-game-production-coordinator-intern-at-nexora-solutions-4494274908",
+    "location": "El Segundo, CA",
+    "posted": "2026-11-29",
+    "title": "Video Game Production Coordinator Intern"
+  },
   "4494300077": {
     "apply_url": "https://www.linkedin.com/jobs/view/2027-spring-internship-vehicle-software-integration-engineer-at-paccar-4494300077",
     "category": "Software Engineering",
@@ -16851,6 +16411,28 @@
     "posted": "2026-11-26",
     "title": "Video Game Playtester | Intern | Part-Time Remote | Join an Indie Game Studio"
   },
+  "4495603642": {
+    "apply_url": "https://www.linkedin.com/jobs/view/systems-engineering-internship-at-lyntris-4495603642",
+    "category": "Software Engineering",
+    "company": "Lyntris",
+    "first_seen": "2026-11-29",
+    "id": "4495603642",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/systems-engineering-internship-at-lyntris-4495603642",
+    "location": "Ann Arbor, MI",
+    "posted": "2026-11-29",
+    "title": "Systems Engineering Internship"
+  },
+  "4495619003": {
+    "apply_url": "https://www.linkedin.com/jobs/view/trainee-intern-full-stack-developer-at-ryzoe-4495619003",
+    "category": "Software Engineering",
+    "company": "Ryzoe",
+    "first_seen": "2026-11-29",
+    "id": "4495619003",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/trainee-intern-full-stack-developer-at-ryzoe-4495619003",
+    "location": "United States",
+    "posted": "2026-11-29",
+    "title": "Trainee (Intern) Full Stack Developer"
+  },
   "4495818691": {
     "apply_url": "https://www.linkedin.com/jobs/view/ai-engineer-intern-at-propopia-4495818691",
     "category": "Software Engineering",
@@ -16883,5 +16465,27 @@
     "location": "Miami, FL",
     "posted": "2026-11-28",
     "title": "AI Frontend Engineer Intern (U.S.A Only)"
+  },
+  "4496045758": {
+    "apply_url": "https://www.linkedin.com/jobs/view/angular-developer-intern-at-soch-inc-4496045758",
+    "category": "Software Engineering",
+    "company": "Soch, Inc",
+    "first_seen": "2026-11-29",
+    "id": "4496045758",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/angular-developer-intern-at-soch-inc-4496045758",
+    "location": "Richmond, VA",
+    "posted": "2026-11-29",
+    "title": "Angular Developer - Intern"
+  },
+  "4496093388": {
+    "apply_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-barkreply-4496093388",
+    "category": "Software Engineering",
+    "company": "BarkReply",
+    "first_seen": "2026-11-29",
+    "id": "4496093388",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-barkreply-4496093388",
+    "location": "United States",
+    "posted": "2026-11-29",
+    "title": "Software Engineer Intern"
   }
 }
