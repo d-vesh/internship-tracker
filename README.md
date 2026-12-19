@@ -2,70 +2,105 @@
 
 New **Software Engineering** and **Game Design** internships from LinkedIn, refreshed every morning by a GitHub Action.
 
-_Last updated: 2026-12-18 18:54 UTC · 1415 open postings from the last 30 days · 🆕 = found in the latest run_
+_Last updated: 2026-12-19 18:17 UTC · 1402 open postings from the last 30 days · 🆕 = found in the latest run_
 
-## Software Engineering (1388)
+## Software Engineering (1375)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **Hadrian** 🆕 | Software Engineer Intern | Los Angeles, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-hadrian-4502532703) |
-| **Boston Dynamics** 🆕 | Software Intern, General Software - Logistics Robotics, Stretch Team | Waltham, MA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-intern-general-software-logistics-robotics-stretch-team-at-boston-dynamics-4504111995) |
-| **GM Financial** 🆕 | Intern - Software Development Engineer | Irving, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-software-development-engineer-at-gm-financial-4502961094) |
-| **Copart** 🆕 | Software Engineer Intern | Dallas, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-copart-4504120211) |
-| **Intuitive** 🆕 | Software Engineering Intern | Sunnyvale, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-intuitive-4503923126) |
-| **ByteDance** 🆕 | Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer | San Jose, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-distributed-nosql-database-systems-2027-summer-at-bytedance-4504147369) |
-| **Notion** 🆕 | Software Engineering Intern, Full Stack (Summer 2027) | San Francisco, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-full-stack-summer-2027-at-notion-4503785855) |
-| **Clearwater Analytics** 🆕 | Software Development Intern | Chicago, IL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-clearwater-analytics-4459592105) |
-| **Sysco** 🆕 | Software Dev Engineer Intern | Houston, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-dev-engineer-intern-at-sysco-4504139113) |
-| **ASM** 🆕 | Intern, Product Intelligence Engineering (AI/ML) | Greater Phoenix Area | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-product-intelligence-engineering-ai-ml-at-asm-4488119402) |
-| **Oceaneering** 🆕 | C++ Robotics Algorithm Developer Intern | Austin, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/c%2B%2B-robotics-algorithm-developer-intern-at-oceaneering-4479559982) |
-| **Parsons Corporation** 🆕 | Computer Engineer Internship (Summer 2027) | Huntsville, AL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/computer-engineer-internship-summer-2027-at-parsons-corporation-4502273901) |
-| **Planet** 🆕 | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-radiometry-software-engineering-calibration-validation-at-planet-4503794819) |
-| **Podqi** 🆕 | Software Engineering Intern | San Francisco, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-podqi-4502341601) |
-| **Synopsys Inc** 🆕 | Simulation & Analysis R&D Engineering Summer 2027 Internship | Canonsburg, PA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/simulation-analysis-r-d-engineering-summer-2027-internship-at-synopsys-inc-4503980562) |
-| **Proofpoint** 🆕 | AI Engineer Intern | Dallas, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504135471) |
-| **Penn State University** 🆕 | R&D Engineer Intern | University Park, PA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/r-d-engineer-intern-at-penn-state-university-4502480951) |
-| **TwinRoots** 🆕 | Engineering Intern | Houston, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/engineering-intern-at-twinroots-4469488161) |
-| **Design Ready Controls** 🆕 | Software Developer Intern | Brooklyn Park, MN | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-at-design-ready-controls-4504123422) |
-| **Collins Aerospace** 🆕 | Software Engineering Intern (Summer 2027) | Cedar Rapids, IA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-collins-aerospace-4503795391) |
-| **Corsair** 🆕 | Software Engineering Intern | Milpitas, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-corsair-4502097547) |
-| **Kidde Global Solutions** 🆕 | Software/AI Engineering Intern | Bradenton, FL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-ai-engineering-intern-at-kidde-global-solutions-4502051025) |
-| **Motion** 🆕 | Cloud Developer Intern | Birmingham, AL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/cloud-developer-intern-at-motion-4462086603) |
-| **Boston Dynamics** 🆕 | Software Intern, Controls — Logistics Robotics, Stretch Team | Waltham, MA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-intern-controls-%E2%80%94-logistics-robotics-stretch-team-at-boston-dynamics-4504125373) |
-| **Zoox** 🆕 | PhD Software Engineer Intern, Autonomy Software [Summer 2027] | Foster City, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/phd-software-engineer-intern-autonomy-software-summer-2027-at-zoox-4486933894) |
-| **Haystack** 🆕 | Software Engineer Intern | United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-haystack-4503919827) |
-| **Planet** 🆕 | Intern, Geometric Software Engineer | San Francisco, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-geometric-software-engineer-at-planet-4503913091) |
-| **Remote Hunter** 🆕 | Intern - Software Engineer, AI | United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-software-engineer-ai-at-remote-hunter-4502963011) |
-| **IBM** 🆕 | Back End Developer Intern - NY POK JS - 2027 | Poughkeepsie, NY | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/back-end-developer-intern-ny-pok-js-2027-at-ibm-4477332170) |
-| **Corsair** 🆕 | Software Engineering Intern: Web Platform | Milpitas, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-web-platform-at-corsair-4502086895) |
-| **Corsair** 🆕 | Software Engineering: eCommerce Platform Intern | Milpitas, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-ecommerce-platform-intern-at-corsair-4502088856) |
-| **Proofpoint** 🆕 | AI Engineer Intern | Chicago, IL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504143057) |
-| **Proofpoint** 🆕 | AI Engineer Intern | Sunnyvale, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504138362) |
-| **Clearwater Analytics** 🆕 | Software Development Intern | Chicago, IL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-clearwater-analytics-4459589168) |
-| **Drive Medical** 🆕 | Intern I - Software | Somerset, PA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-i-software-at-drive-medical-4502494877) |
-| **TalentHop** 🆕 | Data Engineering Intern | United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/data-engineering-intern-at-talenthop-4502099371) |
-| **GM Financial** 🆕 | Intern - Data Engineer | Fort Worth, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-data-engineer-at-gm-financial-4502952362) |
-| **ADUSA Distribution** 🆕 | Fall Software Engineer Distribution & Transportation Co-op | Quincy, MA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/fall-software-engineer-distribution-transportation-co-op-at-adusa-distribution-4502948016) |
-| **Corsair** 🆕 | Jr. Front-End Developer Intern | Milpitas, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/jr-front-end-developer-intern-at-corsair-4502084901) |
-| **Rocket** 🆕 | Marketing Application Developer Intern - Summer 2027 | Detroit, MI | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/marketing-application-developer-intern-summer-2027-at-rocket-4502034746) |
-| **ikeGPS** 🆕 | Engineering Intern, Pathfinding (Summer 2027) | Broomfield, CO | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/engineering-intern-pathfinding-summer-2027-at-ikegps-4502490952) |
-| **Motorola Solutions** 🆕 | Intern - Applications Engineer I - Software (Spring 2027) | Los Angeles, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-applications-engineer-i-software-spring-2027-at-motorola-solutions-4502070112) |
-| **Savannah River Nuclear Solutions** 🆕 | Summer Intern - Engineering | Aiken, SC | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/summer-intern-engineering-at-savannah-river-nuclear-solutions-4487759388) |
-| **Proofpoint** 🆕 | AI Engineer Intern | Washington, United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504138361) |
-| **Proofpoint** 🆕 | AI Engineer Intern | New York, NY | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504142156) |
-| **WebBank** 🆕 | Software Development Intern | Salt Lake City, UT | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-webbank-4503765967) |
-| **SPS Commerce** 🆕 | Software Engineer Intern | Minneapolis, MN | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-sps-commerce-4502474946) |
-| **Schonfeld** 🆕 | 2027 Software Engineering Intern | Greenwich, CT | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/2027-software-engineering-intern-at-schonfeld-4503799152) |
-| **Teradyne** 🆕 | Software Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-teradyne-agoura-hills-ca-at-teradyne-4502019973) |
-| **Prophet** 🆕 | Software Engineer Intern — AI Foundry & Digital Growth | New York, NY | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-%E2%80%94-ai-foundry-digital-growth-at-prophet-4503792857) |
-| **CHAMP** 🆕 | Intern, Frontend Engineering | Cleveland, OH | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/intern-frontend-engineering-at-champ-4503778004) |
-| **The Applied Research Laboratory at Penn State University** 🆕 | R&D Engineer Intern | University Park, PA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/r-d-engineer-intern-at-the-applied-research-laboratory-at-penn-state-university-4502479459) |
-| **CHAMP** 🆕 | Intern, Backend Engineering | Cleveland, OH | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/intern-backend-engineering-at-champ-4503751998) |
-| **Teleflex** 🆕 | Software Engineering Intern (Summer 2027) | Morrisville, NC | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-teleflex-4503792789) |
-| **Genentech** 🆕 | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco, CA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/2027-summer-intern-co-op-ai-evaluation-and-test-engineering-operational-intelligence-at-genentech-4503782600) |
-| **Honeywell Technologies** 🆕 | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Atlanta, GA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/full-stack-software-engineer-co-op-masters-atlanta-ga-at-honeywell-technologies-4503767720) |
-| **Honeywell Technologies** 🆕 | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/cybersecurity-data-engineering-ai-analytics-intern-at-honeywell-technologies-4503781166) |
-| **Quest Analytics®,LLC** 🆕 | Data Engineer Intern - Summer 2027 | Overland Park, KS | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/data-engineer-intern-summer-2027-at-quest-analytics%C2%AE-llc-4500748157) |
+| **Zoox** 🆕 | Software Engineer Intern, Software Systems [Summer 2027] | Foster City, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-software-systems-summer-2027-at-zoox-4486933893) |
+| **Cisco** 🆕 | Software Engineer Full Stack / Backend I (Intern) – United States | Milpitas, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-full-stack-backend-i-intern-%E2%80%93-united-states-at-cisco-4504196065) |
+| **Cisco** 🆕 | Software Engineer Full Stack / Backend I (Intern) – United States | San Jose, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-full-stack-backend-i-intern-%E2%80%93-united-states-at-cisco-4504183727) |
+| **7-Eleven** 🆕 | Software Engineer Intern | Irving, TX | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-7-eleven-4504332342) |
+| **DwyerOmega** 🆕 | Software Engineering Intern | Westerville, OH | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-dwyeromega-4488056688) |
+| **Northrop Grumman** 🆕 | 2027 S/W Embedded Engineering Intern – Buffalo NY | Buffalo, NY | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/2027-s-w-embedded-engineering-intern-%E2%80%93-buffalo-ny-at-northrop-grumman-4504322391) |
+| **Nooks** 🆕 | Software Engineer, Intern | San Francisco, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-nooks-4486910544) |
+| **SPX Technologies** 🆕 | Software Engineering Generative AI Intern | Elk Grove Village, IL | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-generative-ai-intern-at-spx-technologies-4488423805) |
+| **Rubrik** 🆕 | Software Engineering Intern, Summer 2027 | Palo Alto, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-rubrik-4504300187) |
+| **Invesco** 🆕 | Early Career Intern - Engineering | Atlanta, GA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/early-career-intern-engineering-at-invesco-4504328396) |
+| **Uber** 🆕 | Software Engineering Intern (PhD) | Sunnyvale, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-phd-at-uber-4504341369) |
+| **Cisco** 🆕 | Software Engineer Full Stack / Backend I (Intern) – United States | Triangle, NC | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-full-stack-backend-i-intern-%E2%80%93-united-states-at-cisco-4504194174) |
+| **CGI** 🆕 | Software Developer Intern – Summer Internship Program | Denver, CO | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-%E2%80%93-summer-internship-program-at-cgi-4504309705) |
+| **KLA** 🆕 | Algorithm Engineering Intern (AI, Computer Vision & Software Engineering) | Milpitas, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/algorithm-engineering-intern-ai-computer-vision-software-engineering-at-kla-4469305037) |
+| **Vexra Engineering** 🆕 | Engineering Intern | Charleston, SC | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/engineering-intern-at-vexra-engineering-4502591679) |
+| **MedPro Group** 🆕 | Software Engineer Intern | Fort Wayne, IN | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-medpro-group-4488407778) |
+| **AeroMatrix 12** 🆕 | Engineering Intern | Tysons Corner, VA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/engineering-intern-at-aeromatrix-12-4503368201) |
+| **FDB (First Databank, Inc.)** 🆕 | Software Engineering Intern | Carmel, IN | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-fdb-first-databank-inc-4486752865) |
+| **Microsoft** 🆕 | Research Intern - Efficient AI Software Systems | Redmond, WA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/research-intern-efficient-ai-software-systems-at-microsoft-4480367581) |
+| **MechNova** 🆕 | Engineering Intern | Tysons Corner, VA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/engineering-intern-at-mechnova-4504342280) |
+| **Forward** 🆕 | UI Engineer Intern | Santa Clara, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/ui-engineer-intern-at-forward-4504179962) |
+| **Raft** 🆕 | Full Stack Engineering Intern - Summer 2027 | McLean, VA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/full-stack-engineering-intern-summer-2027-at-raft-4486925957) |
+| **Motion** 🆕 | Software Engineer - QA Analyst Intern | Birmingham, AL | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-qa-analyst-intern-at-motion-4462424989) |
+| **Cisco** 🆕 | Software Engineer Full Stack / Backend I (Intern) – United States | San Francisco, CA | 2026-12-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-full-stack-backend-i-intern-%E2%80%93-united-states-at-cisco-4504179865) |
+| **North Atlantic Industries** 🆕 | Intern - Software Engineer (Summer 2027) | Bohemia, NY | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-software-engineer-summer-2027-at-north-atlantic-industries-4502564897) |
+| **Eulerity** 🆕 | Forward Deployed Engineer Intern | New York City Metropolitan Area | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/forward-deployed-engineer-intern-at-eulerity-4504166973) |
+| **Apex** 🆕 | Software Engineering (FPGA) Internship (Summer 2027) | Los Angeles, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-fpga-internship-summer-2027-at-apex-4504165930) |
+| **IBM** 🆕 | Software Developer Intern 2027 | Lowell, MA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-2027-at-ibm-4502572401) |
+| **Evolv Technology** 🆕 | Front-End Software Engineering Intern (Summer 27') | Waltham, MA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/front-end-software-engineering-intern-summer-27-at-evolv-technology-4504158741) |
+| **MillerKnoll** 🆕 | AI Solutions Engineering Intern | Holland, MI | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-solutions-engineering-intern-at-millerknoll-4503301545) |
+| **Proofpoint** 🆕 | Software Engineer Intern | Sunnyvale, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-proofpoint-4504172993) |
+| **Virtu Financial** 🆕 | Internship – Site Reliability Engineer | New York, NY | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/internship-%E2%80%93-site-reliability-engineer-at-virtu-financial-4504175642) |
+| **IBM** 🆕 | Software Developer Intern 2027 | Durham, NC | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-2027-at-ibm-4502568570) |
+| **Proofpoint** 🆕 | AI Engineer Intern | Miami, FL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504122986) |
+| **IBM** 🆕 | AI Software Engineer Intern 2027 | Poughkeepsie, AR | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-software-engineer-intern-2027-at-ibm-4502567689) |
+| **Clearwater Analytics** | Software Development Intern | Chicago, IL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-clearwater-analytics-4459589168) |
+| **Clearwater Analytics** | Software Development Intern | Chicago, IL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-clearwater-analytics-4459592105) |
+| **Motion** | Cloud Developer Intern | Birmingham, AL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/cloud-developer-intern-at-motion-4462086603) |
+| **TwinRoots** | Engineering Intern | Houston, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/engineering-intern-at-twinroots-4469488161) |
+| **IBM** | Back End Developer Intern - NY POK JS - 2027 | Poughkeepsie, NY | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/back-end-developer-intern-ny-pok-js-2027-at-ibm-4477332170) |
+| **Oceaneering** | C++ Robotics Algorithm Developer Intern | Austin, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/c%2B%2B-robotics-algorithm-developer-intern-at-oceaneering-4479559982) |
+| **Zoox** | PhD Software Engineer Intern, Autonomy Software [Summer 2027] | Foster City, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/phd-software-engineer-intern-autonomy-software-summer-2027-at-zoox-4486933894) |
+| **Savannah River Nuclear Solutions** | Summer Intern - Engineering | Aiken, SC | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/summer-intern-engineering-at-savannah-river-nuclear-solutions-4487759388) |
+| **ASM** | Intern, Product Intelligence Engineering (AI/ML) | Greater Phoenix Area | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-product-intelligence-engineering-ai-ml-at-asm-4488119402) |
+| **Rocket** | Marketing Application Developer Intern - Summer 2027 | Detroit, MI | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/marketing-application-developer-intern-summer-2027-at-rocket-4502034746) |
+| **Kidde Global Solutions** | Software/AI Engineering Intern | Bradenton, FL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-ai-engineering-intern-at-kidde-global-solutions-4502051025) |
+| **Motorola Solutions** | Intern - Applications Engineer I - Software (Spring 2027) | Los Angeles, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-applications-engineer-i-software-spring-2027-at-motorola-solutions-4502070112) |
+| **Corsair** | Jr. Front-End Developer Intern | Milpitas, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/jr-front-end-developer-intern-at-corsair-4502084901) |
+| **Corsair** | Software Engineering Intern: Web Platform | Milpitas, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-web-platform-at-corsair-4502086895) |
+| **Corsair** | Software Engineering: eCommerce Platform Intern | Milpitas, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-ecommerce-platform-intern-at-corsair-4502088856) |
+| **Corsair** | Software Engineering Intern | Milpitas, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-corsair-4502097547) |
+| **TalentHop** | Data Engineering Intern | United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/data-engineering-intern-at-talenthop-4502099371) |
+| **Parsons Corporation** | Computer Engineer Internship (Summer 2027) | Huntsville, AL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/computer-engineer-internship-summer-2027-at-parsons-corporation-4502273901) |
+| **Podqi** | Software Engineering Intern | San Francisco, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-podqi-4502341601) |
+| **Penn State University** | R&D Engineer Intern | University Park, PA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/r-d-engineer-intern-at-penn-state-university-4502480951) |
+| **ikeGPS** | Engineering Intern, Pathfinding (Summer 2027) | Broomfield, CO | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/engineering-intern-pathfinding-summer-2027-at-ikegps-4502490952) |
+| **Drive Medical** | Intern I - Software | Somerset, PA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-i-software-at-drive-medical-4502494877) |
+| **Hadrian** | Software Engineer Intern | Los Angeles, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-hadrian-4502532703) |
+| **ADUSA Distribution** | Fall Software Engineer Distribution & Transportation Co-op | Quincy, MA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/fall-software-engineer-distribution-transportation-co-op-at-adusa-distribution-4502948016) |
+| **GM Financial** | Intern - Data Engineer | Fort Worth, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-data-engineer-at-gm-financial-4502952362) |
+| **GM Financial** | Intern - Software Development Engineer | Irving, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-software-development-engineer-at-gm-financial-4502961094) |
+| **Remote Hunter** | Intern - Software Engineer, AI | United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-software-engineer-ai-at-remote-hunter-4502963011) |
+| **Notion** | Software Engineering Intern, Full Stack (Summer 2027) | San Francisco, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-full-stack-summer-2027-at-notion-4503785855) |
+| **Planet** | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-radiometry-software-engineering-calibration-validation-at-planet-4503794819) |
+| **Collins Aerospace** | Software Engineering Intern (Summer 2027) | Cedar Rapids, IA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-collins-aerospace-4503795391) |
+| **Planet** | Intern, Geometric Software Engineer | San Francisco, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/intern-geometric-software-engineer-at-planet-4503913091) |
+| **Haystack** | Software Engineer Intern | United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-haystack-4503919827) |
+| **Intuitive** | Software Engineering Intern | Sunnyvale, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-intuitive-4503923126) |
+| **Synopsys Inc** | Simulation & Analysis R&D Engineering Summer 2027 Internship | Canonsburg, PA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/simulation-analysis-r-d-engineering-summer-2027-internship-at-synopsys-inc-4503980562) |
+| **Boston Dynamics** | Software Intern, General Software - Logistics Robotics, Stretch Team | Waltham, MA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-intern-general-software-logistics-robotics-stretch-team-at-boston-dynamics-4504111995) |
+| **Copart** | Software Engineer Intern | Dallas, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-copart-4504120211) |
+| **Design Ready Controls** | Software Developer Intern | Brooklyn Park, MN | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-at-design-ready-controls-4504123422) |
+| **Boston Dynamics** | Software Intern, Controls — Logistics Robotics, Stretch Team | Waltham, MA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-intern-controls-%E2%80%94-logistics-robotics-stretch-team-at-boston-dynamics-4504125373) |
+| **Proofpoint** | AI Engineer Intern | Dallas, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504135471) |
+| **Proofpoint** | AI Engineer Intern | Washington, United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504138361) |
+| **Proofpoint** | AI Engineer Intern | Sunnyvale, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504138362) |
+| **Sysco** | Software Dev Engineer Intern | Houston, TX | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-dev-engineer-intern-at-sysco-4504139113) |
+| **Proofpoint** | AI Engineer Intern | New York, NY | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504142156) |
+| **Proofpoint** | AI Engineer Intern | Chicago, IL | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/ai-engineer-intern-at-proofpoint-4504143057) |
+| **ByteDance** | Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer | San Jose, CA | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-distributed-nosql-database-systems-2027-summer-at-bytedance-4504147369) |
+| **Quest Analytics®,LLC** | Data Engineer Intern - Summer 2027 | Overland Park, KS | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/data-engineer-intern-summer-2027-at-quest-analytics%C2%AE-llc-4500748157) |
+| **Teradyne** | Software Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-teradyne-agoura-hills-ca-at-teradyne-4502019973) |
+| **SPS Commerce** | Software Engineer Intern | Minneapolis, MN | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-sps-commerce-4502474946) |
+| **The Applied Research Laboratory at Penn State University** | R&D Engineer Intern | University Park, PA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/r-d-engineer-intern-at-the-applied-research-laboratory-at-penn-state-university-4502479459) |
+| **CHAMP** | Intern, Backend Engineering | Cleveland, OH | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/intern-backend-engineering-at-champ-4503751998) |
+| **WebBank** | Software Development Intern | Salt Lake City, UT | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-webbank-4503765967) |
+| **Honeywell Technologies** | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Atlanta, GA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/full-stack-software-engineer-co-op-masters-atlanta-ga-at-honeywell-technologies-4503767720) |
+| **CHAMP** | Intern, Frontend Engineering | Cleveland, OH | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/intern-frontend-engineering-at-champ-4503778004) |
+| **Honeywell Technologies** | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/cybersecurity-data-engineering-ai-analytics-intern-at-honeywell-technologies-4503781166) |
+| **Genentech** | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco, CA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/2027-summer-intern-co-op-ai-evaluation-and-test-engineering-operational-intelligence-at-genentech-4503782600) |
+| **Teleflex** | Software Engineering Intern (Summer 2027) | Morrisville, NC | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-teleflex-4503792789) |
+| **Prophet** | Software Engineer Intern — AI Foundry & Digital Growth | New York, NY | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-%E2%80%94-ai-foundry-digital-growth-at-prophet-4503792857) |
+| **Schonfeld** | 2027 Software Engineering Intern | Greenwich, CT | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/2027-software-engineering-intern-at-schonfeld-4503799152) |
 | **Palantir Technologies** | Software Engineer, Internship | Palo Alto, CA | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-internship-at-palantir-technologies-4434151279) |
 | **IBM** | Software Developer Intern/Tucson-AZ | Tucson, AZ | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-tucson-az-at-ibm-4456521199) |
 | **Clearwater Analytics** | Software Development Intern | Chicago, IL | 2026-12-17 | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-clearwater-analytics-4459565675) |
@@ -1348,60 +1383,12 @@ _Last updated: 2026-12-18 18:54 UTC · 1415 open postings from the last 30 days 
 | **Garmin** | Software Engineering Intern | Manhattan, KS | 2026-11-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-garmin-4492460053) |
 | **Raytheon** | Software Engineering Intern (Summer 2027) | Indianapolis, IN | 2026-11-19 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-raytheon-4492468488) |
 | **Volvo Construction Equipment** | Intern: Software (Summer 2027) | Shippensburg, PA | 2026-11-19 | [Apply](https://www.linkedin.com/jobs/view/intern-software-summer-2027-at-volvo-construction-equipment-4492474608) |
-| **Baidu USA** | Forward Deployed Engineer Intern | Mountain View, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/forward-deployed-engineer-intern-at-baidu-usa-4465116885) |
-| **The Aerospace Corporation** | 2027 Software Tools and Assurance Grad Intern | El Segundo, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/2027-software-tools-and-assurance-grad-intern-at-the-aerospace-corporation-4491327880) |
-| **Cirrus Logic** | 2027 Internship - Software Engineer (AI/ML) | Austin, TX | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/2027-internship-software-engineer-ai-ml-at-cirrus-logic-4491888732) |
-| **Copart** | Software Engineering Intern | Dallas, TX | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-copart-4492200735) |
-| **HERE Technologies** | Software Engineer Intern | Chicago, IL | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-here-technologies-4492206906) |
-| **Mytra** | Software Engineer Intern | Brisbane, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-mytra-4492232210) |
-| **Collins Aerospace** | Software Engineering Intern (Summer 2027) | Cedar Rapids, IA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-collins-aerospace-4492234227) |
-| **Sierra Space** | 2027 Summer Internship - Software Engineering | Centennial, CO | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/2027-summer-internship-software-engineering-at-sierra-space-4492237191) |
-| **Hubbell Incorporated** | 2027 Summer Intern: Engineering - Embedded Systems | Portsmouth, NH | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/2027-summer-intern-engineering-embedded-systems-at-hubbell-incorporated-4448305930) |
-| **Monolithic Power Systems** | AI Developer Intern | San Jose, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/ai-developer-intern-at-monolithic-power-systems-4458532704) |
-| **BAE Systems, Inc.** | Software Developer Intern III, Summer 2027 (Onsite) | Rome, NY | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-iii-summer-2027-onsite-at-bae-systems-inc-4465222793) |
-| **Mercury Systems** | 2027 Information & Engineering Systems Intern | Andover, MA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/2027-information-engineering-systems-intern-at-mercury-systems-4466597016) |
-| **Intuit** | Summer 2027: Software Engineering Intern - Cybersecurity | Mountain View, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/summer-2027-software-engineering-intern-cybersecurity-at-intuit-4467715984) |
-| **Intuit** | Summer 2027: Software Engineering Intern - Full Stack | Charlotte, NC | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/summer-2027-software-engineering-intern-full-stack-at-intuit-4467727046) |
-| **Waymo** | 2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra | Mountain View, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/2027-summer-intern-bs-ms-phd-software-engineer-eval-data-infra-at-waymo-4474636290) |
-| **Meta** | Software Engineering Intern | Bellevue, WA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-meta-4476585579) |
-| **Meta** | Software Engineer Intern, Systems and Infrastructure (PhD) | New York, NY | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-systems-and-infrastructure-phd-at-meta-4476595061) |
-| **LCRA** | Software Applications Development Intern (Summer 2027) | Austin, TX | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-applications-development-intern-summer-2027-at-lcra-4482289188) |
-| **PT Indorama Petrochemical** | AI & Full-Stack Development Intern 2027 | Hilton Head Island, South Carolina Area | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/ai-full-stack-development-intern-2027-at-pt-indorama-petrochemical-4490839213) |
-| **CGI** | Software Developer Intern - Summer Internship Program | Lafayette, LA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-summer-internship-program-at-cgi-4490839475) |
-| **GM Financial** | Intern - Software Development Engineer | Arlington, TX | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/intern-software-development-engineer-at-gm-financial-4490840294) |
-| **CACI International Inc** | Software Engineering Intern - Summer 2027 | Sarasota, FL | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-caci-international-inc-4490874749) |
-| **T-Mobile** | Summer 2027 Software Engineering AI Intern | Atlanta, GA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/summer-2027-software-engineering-ai-intern-at-t-mobile-4491101634) |
-| **Lockheed Martin** | Software Engineering Intern - Summer 2027 | Highlands Ranch, CO | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-lockheed-martin-4491300755) |
-| **Lockheed Martin** | Software Engineering Intern - Summer 2027 | Highlands Ranch, CO | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-summer-2027-at-lockheed-martin-4491300757) |
-| **WD** | Spring 2027 Intern - Software Engineering | Irvine, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/spring-2027-intern-software-engineering-at-wd-4491308658) |
-| **Camping World** | Junior AI Engineering Intern | Chicago, IL | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/junior-ai-engineering-intern-at-camping-world-4491316179) |
-| **CrowdStrike** | Product Engineering Intern - Falcon Guardian | Sunnyvale, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/product-engineering-intern-falcon-guardian-at-crowdstrike-4491320556) |
-| **IMT Insurance** | Software Developer Intern (C#) | West Des Moines, IA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-c%23-at-imt-insurance-4491480788) |
-| **IMT Insurance** | Software Developer Intern (Python) | West Des Moines, IA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-python-at-imt-insurance-4491486733) |
-| **Amentum** | Software Programmer Intern | Tullahoma, TN | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-programmer-intern-at-amentum-4491499249) |
-| **T-Mobile** | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/summer-2027-ai-engineering-internship-at-t-mobile-4491540463) |
-| **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-full-time-internship-jan-june-2027-at-state-street-4491785140) |
-| **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-full-time-internship-jan-june-2027-at-state-street-4491794194) |
-| **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-full-time-internship-jan-june-2027-at-state-street-4491794195) |
-| **State Street** | Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027) | Quincy, MA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intergration-services-full-time-internship-jan-june-2027-at-state-street-4491795247) |
-| **True Rx Health Strategists** | Software Engineer Intern | Washington, IN | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-at-true-rx-health-strategists-4491799247) |
-| **Futurepillar** | Software Engineer Intern, Backend (Summer 2027 - SF) | Nashville, TN | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineer-intern-backend-summer-2027-sf-at-futurepillar-4491813651) |
-| **Futurepillar** | Full Stack Software Engineer Intern - Summer 2027 | Seattle, WA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/full-stack-software-engineer-intern-summer-2027-at-futurepillar-4491816545) |
-| **Futurepillar** | Full Stack Software Engineer Intern - Summer 2027 | New York, NY | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/full-stack-software-engineer-intern-summer-2027-at-futurepillar-4491818420) |
-| **Futurepillar** | Full Stack Software Engineer Intern - Summer 2027 | San Francisco, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/full-stack-software-engineer-intern-summer-2027-at-futurepillar-4491822244) |
-| **Airbnb** | Software Engineering Intern (BS/MS) | San Francisco, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-bs-ms-at-airbnb-4492005458) |
-| **Great American Insurance Group** | Data Engineer Developer Intern – Summer 2027 | Cincinnati, OH | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/data-engineer-developer-intern-%E2%80%93-summer-2027-at-great-american-insurance-group-4492068978) |
-| **Conifer Health Solutions** | Software Developer Intern - Summer 2027 - Onsite in Dallas, TX | Dallas, TX | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-developer-intern-summer-2027-onsite-in-dallas-tx-at-conifer-health-solutions-4492069033) |
-| **Anduril Industries** | 2027 Business Systems Engineer Intern | Costa Mesa, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/2027-business-systems-engineer-intern-at-anduril-industries-4492070099) |
-| **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, MA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-full-time-internship-jan-june-2027-at-state-street-4492071622) |
-| **Sallie Mae** | Software Engineering Intern | Newark, DE | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/software-engineering-intern-at-sallie-mae-4492073199) |
-| **Data Device Corporation** | Engineering Intern - Software | Poway, CA | 2026-11-18 | [Apply](https://www.linkedin.com/jobs/view/engineering-intern-software-at-data-device-corporation-4492080132) |
 
 ## Game Design (27)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **Rock Paper Developers** 🆕 | Game Operations Specialist – Unpaid Educational Internship | United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/game-operations-specialist-%E2%80%93-unpaid-educational-internship-at-rock-paper-developers-4491414959) |
+| **Rock Paper Developers** | Game Operations Specialist – Unpaid Educational Internship | United States | 2026-12-18 | [Apply](https://www.linkedin.com/jobs/view/game-operations-specialist-%E2%80%93-unpaid-educational-internship-at-rock-paper-developers-4491414959) |
 | **IGT** | Game Mathematician Intern | Reno, NV | 2026-12-14 | [Apply](https://www.linkedin.com/jobs/view/game-mathematician-intern-at-igt-4500353490) |
 | **Blizzard Entertainment** | Blizzard 2027 Summer Internships - Game Design (Card Design) | Irvine, CA | 2026-12-11 | [Apply](https://www.linkedin.com/jobs/view/blizzard-2027-summer-internships-game-design-card-design-at-blizzard-entertainment-4492534228) |
 | **Booz Allen Hamilton** | University - 2027 Summer Games Systems Engineer Intern - Annapolis Junction, MD | Annapolis Junction, MD | 2026-12-10 | [Apply](https://www.linkedin.com/jobs/view/university-2027-summer-games-systems-engineer-intern-annapolis-junction-md-at-booz-allen-hamilton-4501040843) |
